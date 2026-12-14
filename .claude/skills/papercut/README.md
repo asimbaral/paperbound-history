@@ -39,13 +39,9 @@ cd papercut
 powershell -ExecutionPolicy Bypass -File setup.ps1
 ```
 
-Setup makes a Python venv in `.venv`, installs the libraries, downloads the Kokoro voice model (~330 MB) to `~/.papercut/kokoro`, and fetches the map data and animation library into `engine/data`.
+Setup makes a Python venv in `.venv`, installs the libraries, downloads the Kokoro voice model (~330 MB) to `models/kokoro` in this folder, and fetches the map data and animation library into `engine/data`.
 
-To use it as a Claude Code skill, link or copy the folder into your skills folder:
-
-```bash
-ln -s "$(pwd)" ~/.claude/skills/papercut
-```
+In this repo it is already a project skill in `.claude/skills/papercut`.
 
 Then ask Claude: *"Make a papercut video about the first computer bug."*
 

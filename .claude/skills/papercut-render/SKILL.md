@@ -1,6 +1,6 @@
 ---
 name: papercut-render
-description: Render every papercut film waiting in a folder ending in _prerender under the videos folder ($PAPERCUT_VIDEOS, default ~/videos), check each finished video for quality, fix what is wrong and re-render. Trigger: /papercut-render.
+description: Render every papercut film waiting in a folder ending in _prerender in the repo's films/ folder, check each finished video for quality, fix what is wrong and re-render. Trigger: /papercut-render.
 ---
 
 # papercut-render
@@ -11,8 +11,8 @@ Renders what `/papercut` built, then checks and fixes it. A film is done only wh
 
 ## 1. Render
 
-- List the queue: `ls -d "${PAPERCUT_VIDEOS:-$HOME/videos}"/*_prerender`. If there is none, say so and stop.
-- Check space with `df -h "${PAPERCUT_VIDEOS:-$HOME/videos}"`. A film takes about 300 MB per minute of video.
+- List the queue: `ls -d films/*_prerender` (from the repo root). If there is none, say so and stop.
+- Check space with `df -h films`. A film takes about 300 MB per minute of video.
 - Run in the background (`run_in_background: true`, `timeout: 7200000`):
   `bash <skills>/papercut-render/render.sh`
   A one-minute film takes about 20 minutes here. Don't start a second run alongside. If the two-hour limit stops a long queue, run it again.

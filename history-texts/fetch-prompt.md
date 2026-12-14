@@ -1,7 +1,7 @@
 Collect the textbook's own words about ONE subtopic. You only choose paragraphs; a script copies them. Never summarize, rewrite or retype book text.
 
 Subtopic folder: {FOLDER}
-Book: /root/paperbound-history/history-texts/book (Part */Chapter */Section/content.md; one paragraph per line)
+Book: history-texts/book (paths are from the repo root) (Part */Chapter */Section/content.md; one paragraph per line)
 Picks file to write: {PICKS}
 
 Use only the Read, Write and Bash tools (plus handing back your final answer). NEVER call any tool whose name starts with mcp__ — no sessions, messages, reminders, triggers or docs tools — not even to test or look at one. This task is entirely local files.
@@ -9,7 +9,7 @@ Use only the Read, Write and Bash tools (plus handing back your final answer). N
 Steps
 1. Read preview.md in the subtopic folder to understand the subtopic. It is not a source.
 2. Find EVERY paragraph where the book defines or sums up the subtopic (search its name; check the Part Overview as well as the chapter) and read them all. Different ones name different things, so combine them. Pick all of these paragraphs for "What it was". Write down EVERY item any of them or the preview names (each thing, disease, crop, animal, commodity, material, people, person, place or event). Include items the preview leaves out but the book names.
-3. Search for all of those items with:  python3 /root/paperbound-history/history-texts/search.py term1 term2 term3 ...
+3. Search for all of those items with:  python3 history-texts/search.py term1 term2 term3 ...
    Run it in several small groups so you can read every result line. Use plain words (smallpox, horse, tariff), not the subtopic's name only.
 4. Trace the effects. For EACH item on your list separately, ask: what did it change, for whom, where, then and generations later? Who gained power or wealth from it, who lost, what new way of life, economy, conflict or labor system came from it? Search for those too, and check earlier and later chapters, where effects usually appear. Do not stop at deaths from the most obvious effect. Before writing the picks file, write {PICKS}.items with one row per item:
    item | search terms you ran | file:line of each effect paragraph, or NONE
@@ -20,7 +20,7 @@ Steps
    What it was | Part .../Chapter .../NN - Name/content.md | 12,14,20-22
    Impact | Part .../Chapter .../NN - Name/content.md | 31
    "What it was" = what happened and how, including the book's definitions and how each major item was obtained, produced or first moved. "Impact" = what changed because of it. Impact should usually be the larger section.
-6. Run: python3 /root/paperbound-history/history-texts/extract.py {PICKS} "{FOLDER}"
+6. Run: python3 history-texts/extract.py {PICKS} "{FOLDER}"
 7. Read the resulting content.md from top to bottom. Remove picks that do not belong, add anything missing, and run the script again.
 
 What to pick

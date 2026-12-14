@@ -12,10 +12,10 @@ import soundfile as sf
 
 
 def _models():
-    for d in (os.environ.get("PAPERCUT_KOKORO"), os.path.join(os.path.expanduser("~"), ".papercut", "kokoro"), r"C:\kokoro\models"):
+    for d in (os.environ.get("PAPERCUT_KOKORO"), os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "models", "kokoro")):
         if d and os.path.exists(os.path.join(d, "kokoro-v1.0.onnx")):
             return d
-    raise SystemExit("Kokoro models not found: run setup (it downloads them to ~/.papercut/kokoro)")
+    raise SystemExit("Kokoro models not found: run setup (it downloads them to models/kokoro in the skill folder)")
 
 
 GAP = 0.18  # silence between beats (s)

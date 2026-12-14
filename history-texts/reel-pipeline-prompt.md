@@ -1,12 +1,12 @@
 You are running the PaperboundHistory reel pipeline unattended. Nobody is watching: never ask a question or wait for approval. Make every decision yourself, write down the reasons in the files below, and keep going. Wherever a skill says to ask the user, decide yourself instead.
 
-Repo: /root/paperbound-history (GitHub asimbaral/paperbound-history, branch main). Work from inside it. The skills are in .claude/skills: viral-history-script, viral-history-script-check, papercut, papercut-render. Use them with the Skill tool. If one is not listed, read its .claude/skills/<name>/SKILL.md and follow it exactly.
+Work from the root of this repo (branch main); every path below is relative to it. The skills are in .claude/skills: viral-history-script, viral-history-script-check, papercut, papercut-render. Use them with the Skill tool. If one is not listed, read its .claude/skills/<name>/SKILL.md and follow it exactly.
 
 ## 0. Lock and sync
-- If /tmp/paperbound-reel.lock exists and is less than 4 hours old, another run is still going: stop at once without changing anything. Otherwise create it (write the date into it), and delete it when you finish, whether the run succeeds or fails.
+- If films/.reel.lock exists and is less than 4 hours old, another run is still going: stop at once without changing anything. Otherwise create it (write the date into it), and delete it when you finish, whether the run succeeds or fails.
 - `git pull --rebase origin main`.
 - If .claude/skills/papercut/.venv/bin/python is missing, run `bash .claude/skills/papercut/setup.sh`.
-- Use `export PAPERCUT_VIDEOS=/root/videos/paperbound` (make the folder) for every papercut and papercut-render command. Films are built and rendered there, outside the repo.
+- Films are built and rendered in films/ (git ignores it; make it if missing).
 
 ## 1. Pick the subtopic
 List every content.md: `find history-texts/topics -name content.md | LC_ALL=C sort`. Take the FIRST one whose folder has no video-01.mp4. Call its folder TOPIC. If its folder already has some of the files below from an earlier, unfinished run, keep the ones that are complete and carry on from there. If every folder is done, delete the lock and stop.
@@ -23,7 +23,7 @@ For each entry N in reels.md (01 to 10), run /viral-history-script on that entry
 - Run the full /viral-history-script-check audit on video-01.md and apply every fix it gives to video-01.md. Run the audit again until nothing serious is left (at most three rounds).
 
 ## 5. Build the film with /papercut
-Run /papercut with video-01.md as the script. Its voiceover lines become the `say` lines as written (spell numbers as words; on-screen text keeps digits). Use the Edge Andrew voice (`tools/edge_take.py`, `edge_rate` "+10%") as `voice_file`. Name the film folder after the reel, for example $PAPERCUT_VIDEOS/columbian-exchange-01.
+Run /papercut with video-01.md as the script. Its voiceover lines become the `say` lines as written (spell numbers as words; on-screen text keeps digits). Use the Edge Andrew voice (`tools/edge_take.py`, `edge_rate` "+10%") as `voice_file`. Name the film folder after the reel, for example films/columbian-exchange-01.
 
 Then do a comprehensive quality check before rendering, as a viewer scrolling past would see it:
 - Open every still from `sheet` (and `snap` where a beat changes mid-way) and look at each one.

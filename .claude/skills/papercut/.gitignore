@@ -11,3 +11,4 @@ engine/data/*.json
 **/sheet.png
 **/sheet.png.json
 engine/CREDITS.txt
+models/

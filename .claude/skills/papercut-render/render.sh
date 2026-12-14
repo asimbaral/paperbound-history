@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Render every film folder ending in _prerender, one at a time. The suffix stays until the film passes its check.
 # usage: render.sh [videos_dir]
-videos="${1:-${PAPERCUT_VIDEOS:-$HOME/videos}}"
+videos="${1:-$(cd "$(dirname "$0")/../../.." && pwd)/films}"
 skill="${PAPERCUT_SKILL:-$(cd "$(dirname "$0")/../papercut" && pwd)}"
 shopt -s nullglob
 found=0; failed=0

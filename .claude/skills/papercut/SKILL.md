@@ -26,7 +26,7 @@ Paths (relative to this skill's own folder, the one this SKILL.md is in):
 - engine: `<skill>/engine/papercut.py`
 - python: `<skill>/.venv/Scripts/python.exe` on Windows, `<skill>/.venv/bin/python` on macOS / Linux (made by setup)
 
-Make one folder per film inside the videos folder (`$PAPERCUT_VIDEOS`, default `~/videos`; `/papercut-render` looks there) and run every command from inside it, e.g. `"<python>" "<skill>/engine/papercut.py" make story.json`.
+Make one folder per film inside the repo's `films/` folder (git ignores it; `/papercut-render` looks there) and run every command from inside it, e.g. `"<python>" "<skill>/engine/papercut.py" make story.json`.
 
 ## What makes it look like the real thing
 

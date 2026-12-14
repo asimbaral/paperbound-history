@@ -1,6 +1,6 @@
 import sys
 from pathlib import Path
-base = Path("/root/paperbound-history/history-texts/book")
+base = Path(__file__).resolve().parents[4] / "book"
 for arg in sys.argv[1:]:
     rel, spec = arg.split("::")
     lines = (base / rel).read_text(encoding="utf-8").splitlines()

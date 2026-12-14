@@ -10,7 +10,7 @@ if (-not (Test-Path "$root\.venv")) { python -m venv "$root\.venv" }
 & "$root\.venv\Scripts\python.exe" -m pip install -q -U pip
 & "$root\.venv\Scripts\python.exe" -m pip install -q -r "$root\requirements.txt"
 
-$models = Join-Path $HOME ".papercut\kokoro"
+$models = Join-Path $PSScriptRoot "models\kokoro"
 New-Item -ItemType Directory -Force $models | Out-Null
 $rel = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0"
 foreach ($f in "kokoro-v1.0.onnx", "voices-v1.0.bin") {

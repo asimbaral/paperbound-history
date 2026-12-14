@@ -11,7 +11,7 @@ done
 "$root/.venv/bin/python" -m pip install -q -U pip
 "$root/.venv/bin/python" -m pip install -q -r "$root/requirements.txt"
 
-models="$HOME/.papercut/kokoro"
+models="$root/models/kokoro"
 mkdir -p "$models"
 rel="https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0"
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do
