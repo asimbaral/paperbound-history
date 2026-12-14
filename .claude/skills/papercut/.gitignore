@@ -1,4 +1,4 @@
-.venv/
+.venv
 _test/
 __pycache__/
 engine/data/*.js
