@@ -1,0 +1,5 @@
+cerro.jpg: File:Cerro Rico Potosi (pixinn.net).jpg | Christophe Meneboeuf | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Cerro_Rico_Potosi_(pixinn.net).jpg
+cieza.png: File:1554-cerro rico-cieza.png | José Fuertes | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:1554-cerro_rico-cieza.png
+philip.jpg: File:King Philip II of Spain, by Sofonisba Anguissola (Museo del Prado, Madrid).jpg | Sofonisba Anguissola | Public domain | https://commons.wikimedia.org/wiki/File:King_Philip_II_of_Spain,_by_Sofonisba_Anguissola_(Museo_del_Prado,_Madrid).jpg
+coin.jpg: File:8 reales de 1651 (Potosí) - anverso.jpg | Reinhard Saczewski | CC0 | https://commons.wikimedia.org/wiki/File:8_reales_de_1651_(Potos%C3%AD)_-_anverso.jpg
+music: "Sneaky Snitch" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/

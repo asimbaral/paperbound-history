@@ -1,0 +1,331 @@
+{
+ "title": "Rich in Silver, Broke Anyway",
+ "slug": "columbian-exchange-02",
+ "format": "9:16",
+ "music": "sneaky-snitch",
+ "seed": 202,
+ "voice_file": "edge_take.wav",
+ "edge_rate": "+10%",
+ "images": {
+  "cerro": {
+   "commons": "File:Cerro Rico Potosi (pixinn.net).jpg",
+   "cut": false,
+   "accent": "mustard",
+   "size": 1100,
+   "color": true
+  },
+  "cieza": {
+   "commons": "File:1554-cerro rico-cieza.png",
+   "cut": false,
+   "accent": "red",
+   "size": 1000
+  },
+  "philip": {
+   "commons": "File:King Philip II of Spain, by Sofonisba Anguissola (Museo del Prado, Madrid).jpg",
+   "cut": true,
+   "accent": "red",
+   "size": 1400,
+   "px": 2560
+  },
+  "coin": {
+   "commons": "File:8 reales de 1651 (Potosí) - anverso.jpg",
+   "cut": true,
+   "accent": "mustard",
+   "size": 900,
+   "color": true
+  }
+ },
+ "beats": [
+  {
+   "say": "A country found a literal mountain of silver, then went broke four times. How do you fumble that?",
+   "kind": "photo",
+   "bg": "rings-mustard",
+   "photo": "cerro",
+   "headline": [
+    "A SILVER",
+    "MOUNTAIN…",
+    "BROKE",
+    "4 TIMES?!"
+   ],
+   "headline_on": [
+    "A",
+    "mountain",
+    "broke",
+    "four"
+   ],
+   "headline_colors": [
+    "",
+    "mustard",
+    "red",
+    ""
+   ],
+   "cap": false
+  },
+  {
+   "say": "That country was Spain. The mountain was Potosí, in today's Bolivia, found in fifteen forty-five.",
+   "kind": "map",
+   "bg": "navy",
+   "map": {
+    "highlight": [
+     "Bolivia"
+    ],
+    "pin": [
+     -65.75,
+     -19.58
+    ],
+    "place": "POTOSÍ",
+    "sea": "teal"
+   },
+   "label": "SPAIN + POTOSÍ",
+   "tags": [
+    {
+     "text": "FOUND 1545",
+     "at": [
+      0.72,
+      0.3
+     ],
+     "color": "mustard",
+     "on": "fifteen"
+    }
+   ]
+  },
+  {
+   "say": "Native men, forced to work in shifts, dug the silver out. Fleets carried it across the ocean.",
+   "kind": "photo",
+   "bg": "kraft",
+   "photo": "cieza",
+   "label": "FORCED LABOUR",
+   "tag": "POTOSÍ, DRAWN 1553",
+   "notes": [
+    {
+     "text": "the mita",
+     "at": [
+      0.5,
+      0.7
+     ],
+     "to": [
+      0.5,
+      0.58
+     ],
+     "on": "shifts",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "say": "For a while, Spain looked like the richest power in Europe. So what went wrong?",
+   "kind": "hero",
+   "size": 900,
+   "bg": "rings-red",
+   "hero": "coin",
+   "label": "THE JACKPOT",
+   "headline": [
+    "SO WHAT",
+    "WENT WRONG?"
+   ],
+   "headline_on": [
+    "So",
+    "wrong"
+   ],
+   "headline_at": "low",
+   "cap": false
+  },
+  {
+   "say": "Problem one: more silver meant more money chasing the same bread and cloth.",
+   "kind": "document",
+   "bg": "teal",
+   "head": "PROBLEM 1",
+   "lines": [
+    "MORE MONEY",
+    "SAME BREAD",
+    "SAME CLOTH"
+   ],
+   "mark": 0,
+   "stamp": "TOO MUCH SILVER",
+   "stamp_on": "chasing"
+  },
+  {
+   "say": "So prices kept climbing. That's called inflation. And Spanish goods got expensive.",
+   "kind": "kinetic",
+   "bg": "red",
+   "lines": [
+    "PRICES UP.",
+    "THAT'S CALLED",
+    "inflation"
+   ],
+   "em": [
+    "inflation"
+   ],
+   "hl": [
+    "UP."
+   ],
+   "tags": [
+    {
+     "text": "SPANISH GOODS: EXPENSIVE",
+     "at": [
+      0.5,
+      0.72
+     ],
+     "color": "mustard",
+     "on": "expensive"
+    }
+   ]
+  },
+  {
+   "say": "People bought cheaper goods from abroad, so the silver flowed straight out of Spain.",
+   "kind": "map",
+   "bg": "mustard",
+   "map": {
+    "highlight": [
+     "Spain"
+    ],
+    "pin": [
+     -3.7,
+     40.4
+    ],
+    "place": "SPAIN",
+    "sea": "navy"
+   },
+   "label": "SILVER OUT → ABROAD",
+   "label_size": 70,
+   "stamp": "CHEAPER ABROAD",
+   "stamp_on": "flowed"
+  },
+  {
+   "say": "Problem two: Spain's king, Philip the Second, spent it on wars, faster than it arrived.",
+   "kind": "hero",
+   "size": "full",
+   "bg": "press-dark",
+   "band": "red",
+   "hero": "philip",
+   "label": "PHILIP II",
+   "headline": [
+    "PROBLEM 2:",
+    "WARS"
+   ],
+   "headline_on": [
+    "Problem",
+    "wars"
+   ],
+   "headline_at": "top",
+   "tags": [
+    {
+     "text": "KING OF SPAIN",
+     "at": [
+      0.75,
+      0.3
+     ],
+     "color": "mustard",
+     "on": "king"
+    }
+   ]
+  },
+  {
+   "say": "He borrowed from foreign bankers, promising them silver from the next treasure fleets.",
+   "kind": "document",
+   "bg": "rings-navy",
+   "head": "LOAN",
+   "lines": [
+    "BORROWED FROM",
+    "FOREIGN BANKERS",
+    "REPAY WITH:",
+    "THE NEXT FLEET"
+   ],
+   "mark": 3
+  },
+  {
+   "say": "And when the money ran short, he stopped paying what he owed. Four times in about forty years.",
+   "kind": "timeline",
+   "bg": "cream",
+   "dates": [
+    "1557",
+    "1560",
+    "1575",
+    "1596"
+   ],
+   "active": 3,
+   "label": "STOPPED PAYING",
+   "stamp": "4 TIMES",
+   "stamp_on": "Four",
+   "drop": true
+  },
+  {
+   "say": "Much of the silver ended up in bankers' vaults in Italy, and even in China.",
+   "kind": "map",
+   "bg": "kraft",
+   "map": {
+    "bbox": [
+     [
+      -10,
+      0
+     ],
+     [
+      125,
+      55
+     ]
+    ],
+    "highlight": [
+     "Italy",
+     "China"
+    ],
+    "pin": [
+     8.93,
+     44.41
+    ],
+    "place": "GENOA",
+    "sea": "teal"
+   },
+   "label": "SILVER → ITALY + CHINA",
+   "label_size": 56
+  },
+  {
+   "say": "By the time Philip died, in fifteen ninety-eight, Spain was in serious economic decline.",
+   "kind": "scene",
+   "bg": "press",
+   "letters": "1598",
+   "letters_on": "fifteen",
+   "letters_at": "mid",
+   "letters_kicker": "PHILIP DIES",
+   "headline": [
+    "SERIOUS",
+    "DECLINE"
+   ],
+   "headline_on": [
+    "serious",
+    "decline"
+   ],
+   "headline_colors": [
+    "red",
+    ""
+   ]
+  },
+  {
+   "say": "So how do you fumble a silver mountain? Inflation, wars and debt.",
+   "kind": "kinetic",
+   "bg": "rings-teal",
+   "lines": [
+    "INFLATION.",
+    "WARS.",
+    "debt."
+   ],
+   "em": [
+    "debt."
+   ],
+   "drop": true
+  },
+  {
+   "say": "Spain got rich in silver, and poor in everything silver couldn't buy.",
+   "kind": "kinetic",
+   "bg": "press-dark",
+   "swap": true,
+   "lines": [
+    "RICH IN SILVER.",
+    "POOR IN",
+    "everything else"
+   ],
+   "em": [
+    "everything else"
+   ]
+  }
+ ]
+}
