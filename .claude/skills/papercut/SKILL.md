@@ -124,7 +124,7 @@ Rules learned the hard way:
 
 Image keys: `commons` (exact `File:` title), `url` (any web image, with `source` and `credit`; classroom only) or `file` (local path), `px` (download width: 1920 default, 2560 or 3840 for a photo you crop hard or print full frame), `cut`, `color`, `dots`, `crop`, `accent` (red, mustard, teal, null), `size`, `cell` (dot size when `dots` is on), `contrast`.
 
-Story keys for sound and look: `voice` (a Kokoro voice) or `voice_file` (one recorded take of the whole script, read in order; any voice works, and it is timed by Whisper), `music` (`investigations` default, `sneaky-snitch`, `dark-fog`, `none`, `bed` for the old synthesised pad, or a path to your own track), `music_gain`, `duck_db`, `sfx_gain`, `foley` (`v1` for the old synthesised set), `light`, `light_strength`, `folds`, `motion_blur`, `ink`.
+Story keys for sound and look: `voice` (a Kokoro voice, or `"none"` to build and preview with no narration: each beat is timed from its word count over silence, and the real voice is added before rendering) or `voice_file` (one recorded take of the whole script, read in order; any voice works, and it is timed by Whisper), `music` (`investigations` default, `sneaky-snitch`, `dark-fog`, `none`, `bed` for the old synthesised pad, or a path to your own track), `music_gain`, `duck_db`, `sfx_gain`, `foley` (`v1` for the old synthesised set), `light`, `light_strength`, `folds`, `motion_blur`, `ink`.
 
 **Scene kinds** (the middle of the frame):
 

@@ -48,6 +48,26 @@ def synth(beats, out_dir, voice="af_heart", speed=1.0, lang="en-us"):
     return path, timing, len(full) / sr
 
 
+def silent(beats, out_dir, wps=2.7):
+    """No voice yet: time every beat from its word count (about 2.7 words a second, plus a breath at each full stop)
+    and write a silent vo.wav, so the film can be built and previewed before any narration exists. Returns the same
+    (path, timing, total) as synth, plus each beat's words spread evenly."""
+    sr = 24000
+    t, timing, words = 0.25, [], []
+    for b in beats:
+        ws = b["say"].split()
+        d = round(max(0.8, len(ws) / wps + 0.3 * len(re.findall(r"[.?!:](\s|$)", b["say"]))), 3)
+        timing.append({"start": round(t, 3), "dur": d})
+        step = d / max(1, len(ws))
+        words.append([{"w": w, "s": round(t + k * step, 3), "e": round(t + (k + 1) * step, 3)} for k, w in enumerate(ws)])
+        t += d + GAP
+    total = t + 0.6
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, "vo.wav")
+    sf.write(path, np.zeros(int(total * sr), np.float32), sr, subtype="PCM_16")
+    return path, timing, words, total
+
+
 def from_take(take, beats, out_dir, model="small", lang="en"):
     """Use any narration recording instead of Kokoro: your own voice, ElevenLabs, VoxCPM, anything.
 

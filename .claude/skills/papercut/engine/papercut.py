@@ -113,6 +113,12 @@ def narrate(story, proj):
         c = json.load(open(cache))
         if c.get("key") == key:
             return c["timing"], c["words"], c["total"]
+    if not take and story.get("voice") == "none":
+        # no narration yet: beats timed from their word count over silence, for building and previewing only
+        vo, timing, words, total = voice.silent(story["beats"], ad)
+        json.dump({"key": key, "timing": timing, "words": words, "total": total}, open(cache, "w"), indent=1)
+        print(f"  no voice (timed from word count) {total:.1f}s, {len(timing)} beats")
+        return timing, words, total
     if take:
         # a real narration take (your own voice, or any voice tool you like) instead of the built-in Kokoro voice
         vo, timing, total = voice.from_take(take, story["beats"], ad, lang=story.get("lang", "en-us")[:2])
