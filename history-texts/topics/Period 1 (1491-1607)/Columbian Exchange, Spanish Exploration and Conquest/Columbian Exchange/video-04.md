@@ -82,7 +82,7 @@ Loop map: 1 → 11 ("It came with a catch." → "here's the catch… erosion") �
 - Round 2: script_audit.py found 0 warnings and nothing serious is left. Verdict: SHIP.
 
 ## Film build (papercut)
-- Film folder: films/columbian-exchange-04_prerender (not rendered). The source is saved in video-04/. Edge Andrew take at +10%: 66.4 s. The first word starts at 0.26 s, and the frame at 0.3 s already shows the sweet-potato plate with "FOREIGN FOOD".
+- Film folder: films/columbian-exchange-04_prerender (not rendered). The source is saved in video-04_prerender/. Edge Andrew take at +10%: 66.4 s. The first word starts at 0.26 s, and the frame at 0.3 s already shows the sweet-potato plate with "FOREIGN FOOD".
 - Quality check fixes:
   - Beat 6 label "1593: THE SWEET POTATO STORY" was cut off on both sides → "1593: SMUGGLED VINES".
   - Beat 9 timeline tags "1700: ~150M" and "1800: ~300M" were clipped at the screen edges → the dates are now plain "1700" and "1800", with "150M → 300M" as the label.

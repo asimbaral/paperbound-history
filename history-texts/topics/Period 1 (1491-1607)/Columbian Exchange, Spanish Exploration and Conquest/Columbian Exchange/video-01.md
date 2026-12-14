@@ -81,7 +81,7 @@ Loop map: 1 → 12 ("one disease sailed back… blamed the neighbours" → "most
 - Round 2 (2026-12-14, after the round 1 fixes): script_audit.py 0 warnings (215 words, est. 87.4 s). Hook, loops, newcomer tags and sourcing re-read: nothing serious left. Minor, kept by choice: no Gen Z marker in the hook (the blame-game angle carries it); "measles" untagged (common word). Verdict: SHIP.
 
 ## Film build (papercut)
-- Film folder: films/columbian-exchange-01_prerender (not rendered). Source saved in video-01/. Edge Andrew take, +10%: 79.1 s.
+- Film folder: films/columbian-exchange-01_prerender (not rendered). Source saved in video-01_prerender/. Edge Andrew take, +10%: 79.1 s.
 - Quality check fixes: beat 3 map label was cut off at both edges ("GERMS: EUROPE → AMERICAS") → "GERMS → THE AMERICAS" at a smaller size; beat 8 "SPANISH DISEASE" tag sat on the "SO WHERE DID" headline → the three tags moved up. First frame at 0.3 s: the landing painting with "ONE DISEASE" already on screen. All pictures are Commons public domain.
 
 ## Why this order

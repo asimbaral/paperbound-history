@@ -81,6 +81,6 @@ Loop map: 1 → 13 ("How do you fumble that?" → "Inflation, wars and debt") ·
 - Round 2: script_audit.py 0 warnings (203 words); nothing serious left. Verdict: SHIP.
 
 ## Film build (papercut)
-- Film folder: films/columbian-exchange-02_prerender (not rendered). Source saved in video-02/. Edge Andrew take, +10%: 68.6 s (the voice service dropped the connection once and the retry worked).
+- Film folder: films/columbian-exchange-02_prerender (not rendered). Source saved in video-02_prerender/. Edge Andrew take, +10%: 68.6 s (the voice service dropped the connection once and the retry worked).
 - Quality check fixes: beat 2 giant "1545" was hidden behind the label → a "FOUND 1545" tag on the map; then moved off the captions; beat 11 map label was cut off ("SILVER → ITALY… AND CHINA") → "SILVER → ITALY + CHINA", smaller.
-- Pictures: Philip II by Sofonisba Anguissola (public domain), the 1651 Potosí 8-reales coin (CC0), the Cieza de León woodcut of the mountain (CC BY-SA 4.0), a photo of Cerro Rico (CC BY-SA 2.5). Credits in video-02/CREDITS.txt.
+- Pictures: Philip II by Sofonisba Anguissola (public domain), the 1651 Potosí 8-reales coin (CC0), the Cieza de León woodcut of the mountain (CC BY-SA 4.0), a photo of Cerro Rico (CC BY-SA 2.5). Credits in video-02_prerender/CREDITS.txt.

@@ -81,6 +81,6 @@ Loop map: 1 → 13 ("Sounds fake? There's a reason." → "The empire was already
 - Round 2: script_audit.py 0 warnings; nothing serious left. Verdict: SHIP.
 
 ## Film build (papercut)
-- Film folder: films/columbian-exchange-03_prerender (not rendered). Source saved in video-03/. Edge Andrew take, +10%: 77.2 s.
+- Film folder: films/columbian-exchange-03_prerender (not rendered). Source saved in video-03_prerender/. Edge Andrew take, +10%: 77.2 s.
 - Quality check fixes: the first frame was an empty ring card (a number card that lands late) → the Lepiani painting of the capture at Cajamarca with "168 GUYS" on at once; the "SOUNDS FAKE" stamp covered the headline → headline moved to the top; beat 3 stamp "BIGGEST IN THE AMERICAS" was cut off → "THE BIGGEST"; beat 9 headline "1532" landed on the label strip → one two-strip headline "NOV. 1532 / 168 MEN"; beat 10 now shows the Atahualpa portrait with a "CAPTURED" stamp, so the capture painting is not used twice.
 - Pictures (all Commons public domain): Pizarro portrait, the Berlin portrait of Atahualpa, Juan Lepiani's "La Captura de Atahualpa", John Harris Valda's Huáscar and Atahualpa.
