@@ -52,6 +52,11 @@ def images(story, root, proj):
             spec = {"commons": spec}
         if "file" in spec:
             raw = os.path.join(root, spec["file"])
+        elif "url" in spec:  # any web image, for classroom films; its source goes into CREDITS.txt
+            ext = os.path.splitext(spec["url"].split("?")[0])[1].lower()
+            raw = os.path.join(src_dir, key + (ext if ext in (".jpg", ".jpeg", ".png") else ".img"))
+            if not os.path.exists(raw):
+                fetch.get_url(spec["url"], raw, credits=credits, source=spec.get("source"), credit=spec.get("credit"))
         else:
             ext = os.path.splitext(spec["commons"])[1].lower()
             ext = ".jpg" if ext in (".tif", ".tiff", ".webp", ".svg") else ext
@@ -59,7 +64,7 @@ def images(story, root, proj):
             if not os.path.exists(raw):
                 # "px": how wide to download (Wikimedia serves 1280 / 1920 / 2560 / 3840). Ask for more when a photo
                 # is cropped hard or printed full frame.
-                fetch.get(spec["commons"], raw, credits=credits, allow_by=spec.get("allow_by", False), width=spec.get("px", 1920))
+                fetch.get(spec["commons"], raw, credits=credits, allow_by=spec.get("allow_by", True), width=spec.get("px", 1920))
         params = {k: spec.get(k) for k in ("cut", "accent", "size", "contrast", "crop", "dots", "cell", "color")} | {"v": 2}
         tag = _h([params, os.path.getsize(raw)])
         out = os.path.join(out_dir, f"{key}-{tag}.png")
@@ -236,7 +241,7 @@ if __name__ == "__main__":
     if cmd == "make":
         make(sys.argv[2], render="--render" in sys.argv, check="--check" in sys.argv)
     elif cmd == "search":
-        c = fetch.search(sys.argv[2], allow_by="--allow-by" in sys.argv)
+        c = fetch.search(sys.argv[2], allow_by="--pd-only" not in sys.argv)
         for i, x in enumerate(c, 1):
             print(f"{i:2d}. {x['title']}  [{x['license']}]  {x['w']}x{x['h']}")
         if len(sys.argv) > 3 and not sys.argv[3].startswith("--"):

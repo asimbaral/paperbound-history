@@ -10,7 +10,7 @@ One topic in, one finished 30-60 s documentary out. No video model, no image mod
 | Part | Tool | Licence |
 |---|---|---|
 | Script, facts, picture choices | Claude | your plan |
-| Archive photos | Wikimedia Commons, public domain / CC0 only | free to use |
+| Archive photos | Wikimedia Commons (public domain, CC0, CC BY, CC BY-SA), or any web image for classroom films | free to use with credit; web images classroom only |
 | Cut-outs | rembg (isnet) + our halftone + scissor edge | MIT / Apache-2.0 |
 | Paper worlds (newspaper, sky, night, rings, graph paper) | generated in code from a seed | ours, MIT |
 | Voice | Kokoro-82M on the CPU, or any recording you bring (`voice_file`) | Apache-2.0 / yours |
@@ -76,7 +76,14 @@ Search the topic. Every date, name and number in the script needs two independen
 <python> <skill>/engine/papercut.py search "Grace Hopper" sheet.png
 ```
 
-Open `sheet.png` and pick by looking, not by title. Rules learned the hard way:
+Open `sheet.png` and pick by looking, not by title. The search shows public domain, CC0, CC BY and CC BY-SA images (`--pd-only` for the first two only).
+
+Where to look, in this order:
+1. Wikimedia Commons public domain or CC0.
+2. Commons CC BY, then CC BY-SA. Their author and licence go into `CREDITS.txt` and must be shown in the description or end card.
+3. **Any image on the web** (news photos, museum and archive sites, private collections), for films shown in a classroom. Find the best true picture of the subject and use it with a `url` key: `{"url": "<direct image link>", "source": "<page it is on>", "credit": "<photographer / owner>"}`. Use the original, largest version, not a thumbnail or a page with a watermark. Its source is credited, and `CREDITS.txt` is then marked **classroom use only**: such a film must not be uploaded or published.
+
+Rules learned the hard way:
 
 - People: `"cut": true` (background removed). The face must be well lit and at least ~400 px tall in the source. Dark or busy photos cut badly: crop tight around the person (`"crop": [l, t, r, b]` as fractions) or use `"cut": false`.
 - A person used full frame needs `"size": 1400` so the face keeps its detail when it is big.
@@ -105,7 +112,7 @@ Open `sheet.png` and pick by looking, not by title. Rules learned the hard way:
 }
 ```
 
-Image keys: `commons` (exact `File:` title) or `file` (local path), `px` (download width: 1920 default, 2560 or 3840 for a photo you crop hard or print full frame), `cut`, `color`, `dots`, `crop`, `accent` (red, mustard, teal, null), `size`, `cell` (dot size when `dots` is on), `contrast`.
+Image keys: `commons` (exact `File:` title), `url` (any web image, with `source` and `credit`; classroom only) or `file` (local path), `px` (download width: 1920 default, 2560 or 3840 for a photo you crop hard or print full frame), `cut`, `color`, `dots`, `crop`, `accent` (red, mustard, teal, null), `size`, `cell` (dot size when `dots` is on), `contrast`.
 
 Story keys for sound and look: `voice` (a Kokoro voice) or `voice_file` (one recorded take of the whole script, read in order; any voice works, and it is timed by Whisper), `music` (`investigations` default, `sneaky-snitch`, `dark-fog`, `none`, `bed` for the old synthesised pad, or a path to your own track), `music_gain`, `duck_db`, `sfx_gain`, `foley` (`v1` for the old synthesised set), `light`, `light_strength`, `folds`, `motion_blur`, `ink`.
 

@@ -1,9 +1,10 @@
-"""Find real archive photos you are allowed to use: Wikimedia Commons, public domain and CC0 only by default.
+"""Find real archive photos: Wikimedia Commons public domain, CC0 and CC BY / CC BY-SA by default, or any web image for classroom use.
 
   search "Harvard Mark II"            -> numbered candidates + a contact sheet PNG to look at
   get "File:Harvard_Mark_II.jpg" out  -> downloads it and appends the credit line to CREDITS.txt
 
-CC BY / CC BY-SA images are allowed with --allow-by; their author + licence go into the credits and must be shown.
+CC BY / CC BY-SA images are allowed by default (--pd-only turns them off); their author + licence go into the credits and must be shown.
+  url  https://.../photo.jpg out [source page]  -> downloads any web image for classroom use and credits its source
 """
 import json
 import os
@@ -35,7 +36,7 @@ def _clean(html):
     return re.sub(r"<[^>]+>", "", html or "").strip()
 
 
-def search(query, limit=24, allow_by=False):
+def search(query, limit=24, allow_by=True):
     data = _get({
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
         "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": limit,
@@ -74,7 +75,7 @@ def contact_sheet(cands, path, cols=4, tw=300):
     """Every candidate on one sheet, numbered, so the pick is made by looking. A thumbnail that will not download
     still gets its numbered cell (marked), so the numbers always match the printed list."""
     if not cands:
-        print("no free-to-use results: try other words, or --allow-by for CC BY")
+        print("no free-to-use results on Commons: try other words, or use a web image with a url key")
         return
     import tempfile
     font = ImageFont.load_default()
@@ -99,7 +100,7 @@ def contact_sheet(cands, path, cols=4, tw=300):
     sheet.save(path)
 
 
-def get(title, out, credits="CREDITS.txt", allow_by=False, width=1920):
+def get(title, out, credits="CREDITS.txt", allow_by=True, width=1920):
     data = _get({"action": "query", "format": "json", "titles": title, "prop": "imageinfo",
                  "iiprop": "url|extmetadata", "iiurlwidth": int(width)})  # 1280 / 1920 / 2560 / 3840 are standard steps
     page = next(iter(data["query"]["pages"].values()))
@@ -107,7 +108,7 @@ def get(title, out, credits="CREDITS.txt", allow_by=False, width=1920):
     md = ii.get("extmetadata", {})
     lic = _clean(md.get("LicenseShortName", {}).get("value"))
     if not (FREE.search(lic) or (allow_by and BY.search(lic))):
-        raise SystemExit(f"refused: {title} is '{lic}', not public domain/CC0 (use --allow-by for CC BY)")
+        raise SystemExit(f"refused: {title} is '{lic}', not public domain/CC0 (CC BY is allowed unless --pd-only)")
     url = (ii.get("thumburl") or ii["url"]).split("?")[0]  # tracking params get rate-limited
     os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
     if not _curl(url, out, tries=5):
@@ -122,10 +123,42 @@ def get(title, out, credits="CREDITS.txt", allow_by=False, width=1920):
     return out
 
 
+CLASSROOM = "CLASSROOM USE ONLY: this film uses web images that are not openly licensed. Show it in class; do not upload or publish it.\n"
+
+
+def get_url(url, out, credits="CREDITS.txt", source=None, credit=None):
+    """Download any image from the web for a classroom film. The source is always credited, and the credits file is
+    marked classroom-only, because these images are not openly licensed."""
+    import subprocess
+    os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
+    browser = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+    for i in range(4):
+        code = subprocess.run(["curl", "-s", "-L", "-o", out, "-w", "%{http_code}", "-A", browser, url],
+                              capture_output=True, text=True).stdout.strip()
+        if code == "200":
+            break
+        time.sleep(2 * (i + 1))
+    else:
+        raise SystemExit(f"download failed ({code}): {url}")
+    try:  # an error page saved as .jpg must not become a picture
+        Image.open(out).verify()
+    except Exception:
+        os.remove(out)
+        raise SystemExit(f"not an image: {url}")
+    existing = open(credits, encoding="utf-8").read() if os.path.exists(credits) else ""
+    if CLASSROOM not in existing:
+        existing = CLASSROOM + existing
+    line = f"{os.path.basename(out)}: {credit or 'unknown'} | not openly licensed, classroom use | {source or url}\n"
+    if line not in existing:
+        existing += line
+    open(credits, "w", encoding="utf-8").write(existing)
+    return out
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     cmd = sys.argv[1]
-    allow = "--allow-by" in sys.argv
+    allow = "--pd-only" not in sys.argv
     args = [a for a in sys.argv[2:] if not a.startswith("--")]
     if cmd == "search":
         c = search(args[0], allow_by=allow)
@@ -137,3 +170,5 @@ if __name__ == "__main__":
             print("sheet:", args[1])
     elif cmd == "get":
         print(get(args[0], args[1], allow_by=allow))
+    elif cmd == "url":
+        print(get_url(args[0], args[1], source=args[2] if len(args) > 2 else None))

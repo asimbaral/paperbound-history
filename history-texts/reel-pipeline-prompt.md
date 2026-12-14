@@ -25,6 +25,8 @@ For each entry N in reels.md (01 to 10), run /viral-history-script on that entry
 ## 5. Build the film with /papercut
 Run /papercut with video-01.md as the script. Its voiceover lines become the `say` lines as written (spell numbers as words; on-screen text keeps digits). Use the Edge Andrew voice (`tools/edge_take.py`, `edge_rate` "+10%") as `voice_file`. Name the film folder after the reel, for example films/columbian-exchange-01.
 
+These films are for classroom use. For every picture, use the best true image of the subject: Commons public domain, CC0 or CC BY first, and any web image (with a `url` key and its source credited) when it shows the subject better or nothing openly licensed exists. Never use a wrong or look-alike picture.
+
 Then do a comprehensive quality check before rendering, as a viewer scrolling past would see it:
 - Open every still from `sheet` (and `snap` where a beat changes mid-way) and look at each one.
 - The first frame shows a strong, readable picture at 0.3 s and the hook headline is big and on screen at once.
@@ -37,8 +39,8 @@ Run /papercut-render. Follow all its checks and fixes. You may change the wordin
 
 ## 7. Save to the repo and push
 - GitHub rejects files over 100 MB, and a finished render is several hundred MB. Make TOPIC/video-01.mp4 from the finished film with `ffmpeg -i <film>.mp4 -c:v libx264 -crf 23 -preset slow -c:a aac -b:a 160k -movflags +faststart TOPIC/video-01.mp4`. If it is still over 95 MB, raise the CRF until it is under. Keep the full-quality master in the film folder.
-- Also copy the film's story.json to TOPIC/video-01.story.json.
-- Commit reels.md, script-01.md to script-10.md, video-01.md, video-01.mp4 and video-01.story.json with the message "Reel: <subtopic name>", then `git pull --rebase origin main` and `git push origin main` (retry network errors up to 4 times with backoff).
+- Also copy the film's story.json to TOPIC/video-01.story.json and its CREDITS.txt to TOPIC/video-01.credits.txt. If the credits say classroom use only, add that line at the top of video-01.md too.
+- Commit reels.md, script-01.md to script-10.md, video-01.md, video-01.mp4, video-01.story.json and video-01.credits.txt with the message "Reel: <subtopic name>", then `git pull --rebase origin main` and `git push origin main` (retry network errors up to 4 times with backoff).
 
 ## 8. Finish
 Delete the lock. End with a short report: the subtopic, the reel picked and why, what the audits and checks fixed, the video path, the commit, and anything you could not fix. If a step failed and you could not recover, commit whatever finished files you have (never a broken video), push, and report what failed.
