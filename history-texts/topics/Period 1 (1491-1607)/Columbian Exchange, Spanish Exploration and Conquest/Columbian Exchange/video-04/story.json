@@ -1,0 +1,283 @@
+{
+ "title": "The Crops That Fed China",
+ "slug": "columbian-exchange-04",
+ "format": "9:16",
+ "music": "investigations",
+ "seed": 404,
+ "voice_file": "edge_take.wav",
+ "edge_rate": "+10%",
+ "images": {
+  "sweet": {
+   "commons": "File:Franz Joseph Märter Sweet potato 1797.jpg",
+   "cut": false,
+   "accent": "red",
+   "size": 1000,
+   "color": true
+  },
+  "peanut": {
+   "commons": "File:Arachis hypogaea - Köhler–s Medizinal-Pflanzen-163.jpg",
+   "cut": false,
+   "accent": "mustard",
+   "size": 900,
+   "color": true
+  },
+  "maize": {
+   "commons": "File:Zea mays - Köhler–s Medizinal-Pflanzen-283.jpg",
+   "cut": false,
+   "accent": "teal",
+   "size": 800,
+   "color": true
+  }
+ },
+ "beats": [
+  {
+   "say": "Food from across the world helped one country double its people. It came with a catch.",
+   "kind": "photo",
+   "bg": "rings-teal",
+   "photo": "sweet",
+   "transition": "cut",
+   "headline": [
+    "FOREIGN FOOD",
+    "2× THE PEOPLE",
+    "THE CATCH?"
+   ],
+   "headline_on": [
+    "Food",
+    "double",
+    "catch"
+   ],
+   "headline_colors": [
+    "",
+    "mustard",
+    "red"
+   ],
+   "cap": false
+  },
+  {
+   "say": "That country was China. The food was crops from the Americas, on the other side of the planet.",
+   "kind": "map",
+   "bg": "navy",
+   "map": {
+    "highlight": [
+     "China",
+     "Mexico",
+     "Peru",
+     "Brazil"
+    ],
+    "pin": [
+     116.4,
+     39.9
+    ],
+    "place": "CHINA",
+    "sea": "teal"
+   },
+   "label": "CHINA ← THE AMERICAS",
+   "label_size": 66
+  },
+  {
+   "say": "For centuries, China ate mostly rice and wheat. Those need flat, rich, well-watered land.",
+   "kind": "kinetic",
+   "bg": "kraft",
+   "lines": [
+    "RICE + WHEAT",
+    "NEED FLAT,",
+    "wet land"
+   ],
+   "em": [
+    "wet land"
+   ],
+   "hl": [
+    "RICE + WHEAT"
+   ],
+   "cap": true
+  },
+  {
+   "say": "And by the sixteen hundreds, the best farmland was already crowded. So how do you feed more people?",
+   "kind": "scene",
+   "bg": "press-dark",
+   "letters": "1600s",
+   "letters_on": "sixteen",
+   "letters_at": "top",
+   "headline": [
+    "NO ROOM",
+    "LEFT?"
+   ],
+   "headline_on": [
+    "crowded",
+    "how"
+   ],
+   "headline_colors": [
+    "mustard",
+    ""
+   ]
+  },
+  {
+   "say": "Then new crops arrived on trading ships: maize, peanuts and sweet potatoes. Maize is corn.",
+   "kind": "board",
+   "bg": "rings-mustard",
+   "center": "sweet",
+   "around": [
+    {
+     "img": "maize",
+     "tag": "CORN"
+    },
+    {
+     "img": "peanut",
+     "tag": "PEANUTS"
+    }
+   ],
+   "label": "NEW ARRIVALS",
+   "circle": "center",
+   "circle_on": "sweet"
+  },
+  {
+   "say": "The story goes that one merchant smuggled sweet potato vines home, right as a famine hit.",
+   "kind": "map",
+   "bg": "cream",
+   "map": {
+    "bbox": [
+     [
+      100,
+      5
+     ],
+     [
+      130,
+      32
+     ]
+    ],
+    "highlight": [
+     "China",
+     "Philippines"
+    ],
+    "pin": [
+     119.3,
+     26.08
+    ],
+    "place": "FUJIAN",
+    "sea": "teal"
+   },
+   "label": "1593: SMUGGLED VINES",
+   "label_size": 60,
+   "stamp": "FAMINE",
+   "stamp_on": "famine"
+  },
+  {
+   "say": "Here's the thing: these crops grew on dry hills and poor soil, where rice never could.",
+   "kind": "kinetic",
+   "bg": "red",
+   "lines": [
+    "GROWS ON",
+    "DRY HILLS.",
+    "RICE",
+    "can't"
+   ],
+   "em": [
+    "can't"
+   ],
+   "swap": false
+  },
+  {
+   "say": "So huge numbers of farmers moved up into the hills, cut down the trees and planted.",
+   "kind": "scene",
+   "bg": "sky",
+   "clouds": 0,
+   "headline": [
+    "UP INTO",
+    "THE HILLS",
+    "TREES CUT"
+   ],
+   "headline_on": [
+    "moved",
+    "hills",
+    "cut"
+   ],
+   "headline_colors": [
+    "",
+    "mustard",
+    "red"
+   ],
+   "headline_at": "mid"
+  },
+  {
+   "say": "In the seventeen hundreds, China's population roughly doubled, to about three hundred million.",
+   "kind": "timeline",
+   "bg": "grid",
+   "dates": [
+    "1700",
+    "1800"
+   ],
+   "active": 1,
+   "label": "150M → 300M",
+   "stamp": "ROUGHLY DOUBLED",
+   "stamp_on": "doubled"
+  },
+  {
+   "say": "One study credits corn alone with about a fifth of China's later growth.",
+   "kind": "number",
+   "bg": "rings-red",
+   "number": "1/5",
+   "sub": "ONE STUDY: CORN",
+   "hero": "maize"
+  },
+  {
+   "say": "But here's the catch. Without trees and roots, the hillsides washed away in the rain.",
+   "kind": "kinetic",
+   "bg": "press-dark",
+   "lines": [
+    "THE CATCH:",
+    "erosion"
+   ],
+   "em": [
+    "erosion"
+   ],
+   "drop": true,
+   "cap": true
+  },
+  {
+   "say": "Soil poured into the rivers, and floods hit the farms below.",
+   "kind": "scene",
+   "bg": "navy",
+   "letters": "FLOOD",
+   "letters_on": "floods",
+   "letters_at": "mid",
+   "letters_kicker": "SILTED RIVERS",
+   "headline": [
+    "SOIL → RIVERS"
+   ],
+   "headline_on": [
+    "Soil"
+   ],
+   "headline_at": "top"
+  },
+  {
+   "say": "So yes, food from across the world helped feed hundreds of millions.",
+   "kind": "photo",
+   "bg": "rings-navy",
+   "photo": "peanut",
+   "label": "AMERICAN CROPS",
+   "tag": "CHINESE BOWLS",
+   "headline": [
+    "HUNDREDS OF",
+    "MILLIONS FED"
+   ],
+   "headline_on": [
+    "hundreds",
+    "millions"
+   ],
+   "headline_at": "top"
+  },
+  {
+   "say": "It filled the bowls, and emptied the hills.",
+   "kind": "kinetic",
+   "bg": "press",
+   "swap": true,
+   "lines": [
+    "FULL BOWLS.",
+    "empty hills"
+   ],
+   "em": [
+    "empty hills"
+   ]
+  }
+ ]
+}

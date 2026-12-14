@@ -1,0 +1,4 @@
+sweet.jpg: File:Franz Joseph Märter Sweet potato 1797.jpg | Franz Joseph Märter | Public domain | https://commons.wikimedia.org/wiki/File:Franz_Joseph_M%C3%A4rter_Sweet_potato_1797.jpg
+peanut.jpg: File:Arachis hypogaea - Köhler–s Medizinal-Pflanzen-163.jpg | Franz Eugen Köhler, Köhler's Medizinal-Pflanzen | Public domain | https://commons.wikimedia.org/wiki/File:Arachis_hypogaea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-163.jpg
+maize.jpg: File:Zea mays - Köhler–s Medizinal-Pflanzen-283.jpg | Franz Eugen Köhler, Köhler's Medizinal-Pflanzen | Public domain | https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg
+music: "Investigations" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
