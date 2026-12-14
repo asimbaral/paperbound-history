@@ -72,6 +72,8 @@ Search the topic. Every date, name and number in the script needs two independen
 
 ### 3. Pictures
 
+**Hand this step to a subagent on Sonnet.** Once the script is written, start one subagent with the Agent tool and `model: "sonnet"` to do all the image searches and web searches for the film. Give it the beats (what each one says and needs to show), the folder of the film, the papercut path and this whole "Pictures" section to follow. Ask it to download nothing it has not looked at, and to return for each picture key: the `commons` title or the `url` with its `source` and `credit`, the licence, and suggested `cut`, `crop` and `size`, plus any beat it could not find a true picture for. You check its picks by opening the contact sheets and `pieces.jpg`, then write story.json yourself.
+
 ```
 <python> <skill>/engine/papercut.py search "Grace Hopper" sheet.png
 ```
