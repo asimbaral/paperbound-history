@@ -1,0 +1,295 @@
+{
+ "title": "168 Men Against an Empire",
+ "slug": "columbian-exchange-03",
+ "format": "9:16",
+ "music": "dark-fog",
+ "seed": 303,
+ "voice_file": "edge_take.wav",
+ "edge_rate": "+10%",
+ "images": {
+  "pizarro": {
+   "commons": "File:Portrait of Francisco Pizarro.jpg",
+   "cut": true,
+   "accent": "red",
+   "size": 1400,
+   "px": 2560
+  },
+  "ata": {
+   "commons": "File:Atahuallpa, Inca XIIII From Berlin Ethnologisches Museum, Staatliche Museen, Berlin, Germany.png",
+   "cut": false,
+   "accent": "mustard",
+   "size": 800
+  },
+  "capture": {
+   "commons": "File:La Captura de Atahualpa - Juan Lepiani 1920s.png",
+   "cut": false,
+   "accent": "red",
+   "size": 1100,
+   "color": true
+  },
+  "brothers": {
+   "commons": "File:John Harris Valda - Huscar and Atahualpa fighting over the Inca Empire.jpg",
+   "cut": false,
+   "accent": "teal",
+   "size": 1100,
+   "color": true
+  }
+ },
+ "beats": [
+  {
+   "say": "Only a hundred sixty-eight guys captured the ruler of millions in one afternoon. Sounds fake? There's a reason.",
+   "kind": "photo",
+   "bg": "rings-red",
+   "photo": "capture",
+   "headline": [
+    "168 GUYS",
+    "VS MILLIONS?!"
+   ],
+   "headline_on": [
+    "Only",
+    "millions"
+   ],
+   "headline_colors": [
+    "mustard",
+    ""
+   ],
+   "stamp": "SOUNDS FAKE",
+   "stamp_on": "Sounds",
+   "cap": false,
+   "transition": "cut",
+   "headline_at": "top"
+  },
+  {
+   "say": "Those guys were Spanish soldiers led by Francisco Pizarro, hunting for gold. The ruler was Atahualpa, emperor of the Inca, in today's Peru.",
+   "kind": "duo",
+   "bg": "press",
+   "left": "pizarro",
+   "right": "ata",
+   "string": true,
+   "label": "PIZARRO VS ATAHUALPA",
+   "label_size": 64,
+   "tags": [
+    {
+     "text": "1532",
+     "at": [
+      0.5,
+      0.3
+     ],
+     "color": "mustard",
+     "on": "Atahualpa"
+    }
+   ]
+  },
+  {
+   "say": "The Inca ran the biggest empire in the Americas. But the reason it fell started years before the Spanish arrived.",
+   "kind": "map",
+   "bg": "teal",
+   "map": {
+    "highlight": [
+     "Peru",
+     "Ecuador",
+     "Bolivia",
+     "Chile"
+    ],
+    "pin": [
+     -71.97,
+     -13.53
+    ],
+    "place": "CUSCO",
+    "sea": "navy"
+   },
+   "label": "THE INCA EMPIRE",
+   "stamp": "THE BIGGEST",
+   "stamp_on": "biggest",
+   "stamp_size": 80
+  },
+  {
+   "say": "A new disease crept down from the north, most likely smallpox. No one there had ever had it.",
+   "kind": "map",
+   "bg": "kraft",
+   "map": {
+    "bbox": [
+     [
+      -100,
+      -30
+     ],
+     [
+      -55,
+      25
+     ]
+    ],
+    "highlight": [
+     "Panama",
+     "Colombia",
+     "Ecuador",
+     "Peru"
+    ],
+    "pin": [
+     -78.5,
+     -0.2
+    ],
+    "place": "QUITO",
+    "sea": "teal"
+   },
+   "label": "A NEW DISEASE → SOUTH",
+   "label_size": 62,
+   "tags": [
+    {
+     "text": "MOST LIKELY SMALLPOX",
+     "at": [
+      0.5,
+      0.3
+     ],
+     "color": "red",
+     "on": "smallpox"
+    }
+   ]
+  },
+  {
+   "say": "So their bodies had no defence. And it moved faster than the strangers who had brought it.",
+   "kind": "kinetic",
+   "bg": "red",
+   "lines": [
+    "ZERO",
+    "DEFENCE.",
+    "GERMS AHEAD",
+    "of armies"
+   ],
+   "em": [
+    "of armies"
+   ],
+   "hl": [
+    "ZERO"
+   ]
+  },
+  {
+   "say": "In the late fifteen twenties, it killed the old emperor. Then it killed the son he'd chosen to rule next.",
+   "kind": "document",
+   "bg": "rings-mustard",
+   "head": "c. 1528",
+   "lines": [
+    "EMPEROR HUAYNA CÁPAC:",
+    "DEAD",
+    "HIS CHOSEN HEIR:",
+    "DEAD"
+   ],
+   "redact": [],
+   "stamp": "DISEASE",
+   "stamp_on": "son"
+  },
+  {
+   "say": "Two other sons both claimed the throne. So the empire split in two.",
+   "kind": "photo",
+   "bg": "navy",
+   "photo": "brothers",
+   "label": "HUÁSCAR VS ATAHUALPA",
+   "label_size": 64,
+   "tag": "THE EMPIRE SPLITS"
+  },
+  {
+   "say": "For about three years, brother fought brother. Atahualpa won. But the war had wrecked the empire.",
+   "kind": "timeline",
+   "bg": "cream",
+   "dates": [
+    "1529",
+    "1532"
+   ],
+   "active": 1,
+   "label": "CIVIL WAR",
+   "stamp": "ATAHUALPA WINS",
+   "stamp_on": "won"
+  },
+  {
+   "say": "And right then, in fifteen thirty-two, Pizarro marched in with his hundred sixty-eight men.",
+   "kind": "hero",
+   "size": "full",
+   "bg": "press-dark",
+   "band": "red",
+   "hero": "pizarro",
+   "headline": [
+    "NOV. 1532",
+    "168 MEN"
+   ],
+   "headline_on": [
+    "right",
+    "hundred"
+   ],
+   "headline_colors": [
+    "mustard",
+    ""
+   ],
+   "headline_at": "top"
+  },
+  {
+   "say": "At a town square, they ambushed the emperor's escort with guns, steel and horses, and grabbed him.",
+   "kind": "hero",
+   "size": 900,
+   "bg": "rings-teal",
+   "hero": "ata",
+   "label": "CAJAMARCA",
+   "stamp": "CAPTURED",
+   "stamp_on": "grabbed",
+   "drop": true
+  },
+  {
+   "say": "He offered a ransom: a room filled once with gold, and twice with silver.",
+   "kind": "document",
+   "bg": "mustard",
+   "head": "RANSOM",
+   "lines": [
+    "1 ROOM OF GOLD",
+    "2 ROOMS OF SILVER"
+   ],
+   "mark": 0
+  },
+  {
+   "say": "The Spanish took it all, then killed him anyway.",
+   "kind": "kinetic",
+   "bg": "press-dark",
+   "lines": [
+    "TOOK IT ALL.",
+    "KILLED HIM",
+    "anyway"
+   ],
+   "em": [
+    "anyway"
+   ],
+   "tags": [
+    {
+     "text": "1533",
+     "at": [
+      0.5,
+      0.72
+     ],
+     "color": "red",
+     "on": "killed"
+    }
+   ]
+  },
+  {
+   "say": "By then, disease may have killed up to half the Inca's people. The empire was already broken.",
+   "kind": "number",
+   "bg": "rings-navy",
+   "number": "50%",
+   "sub": "UP TO HALF DEAD",
+   "stamp": "ESTIMATES VARY",
+   "stamp_on": "broken",
+   "drop": true
+  },
+  {
+   "say": "Pizarro won the ambush. But a germ had beaten the empire first.",
+   "kind": "kinetic",
+   "bg": "press",
+   "swap": true,
+   "lines": [
+    "PIZARRO WON",
+    "THE AMBUSH.",
+    "A GERM WON",
+    "first"
+   ],
+   "em": [
+    "first"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+pizarro.jpg: File:Portrait of Francisco Pizarro.jpg | Amable-Paul Coutan | Public domain | https://commons.wikimedia.org/wiki/File:Portrait_of_Francisco_Pizarro.jpg
+ata.png: File:Atahuallpa, Inca XIIII From Berlin Ethnologisches Museum, Staatliche Museen, Berlin, Germany.png | anonymous | Public domain | https://commons.wikimedia.org/wiki/File:Atahuallpa,_Inca_XIIII_From_Berlin_Ethnologisches_Museum,_Staatliche_Museen,_Berlin,_Germany.png
+capture.png: File:La Captura de Atahualpa - Juan Lepiani 1920s.png | Juan Lepiani | Public domain | https://commons.wikimedia.org/wiki/File:La_Captura_de_Atahualpa_-_Juan_Lepiani_1920s.png
+brothers.jpg: File:John Harris Valda - Huscar and Atahualpa fighting over the Inca Empire.jpg | John Harris Valda | Public domain | https://commons.wikimedia.org/wiki/File:John_Harris_Valda_-_Huscar_and_Atahualpa_fighting_over_the_Inca_Empire.jpg
+music: "Dark Fog" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/
