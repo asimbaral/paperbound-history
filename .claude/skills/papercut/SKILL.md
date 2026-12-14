@@ -83,6 +83,14 @@ Where to look, in this order:
 2. Commons CC BY, then CC BY-SA. Their author and licence go into `CREDITS.txt` and must be shown in the description or end card.
 3. **Any image on the web** (news photos, museum and archive sites, private collections), for films shown in a classroom. Find the best true picture of the subject and use it with a `url` key: `{"url": "<direct image link>", "source": "<page it is on>", "credit": "<photographer / owner>"}`. Use the original, largest version, not a thumbnail or a page with a watermark. Its source is credited, and `CREDITS.txt` is then marked **classroom use only**: such a film must not be uploaded or published.
 
+**If a site is throttling you, go elsewhere.** Wikimedia often answers with 429 (too many requests), times out, or serves an error page instead of the image, and other sites do the same. Don't wait it out or give up on a picture: you have the whole internet to search. Wait a few seconds and retry once. If it still fails, find the same picture or a better one somewhere else and use it with a `url` key, for example:
+- Library of Congress (loc.gov), the National Archives (catalog.archives.gov), the Smithsonian (si.edu, Open Access), NASA, NOAA and other U.S. government sites
+- museums with open collections: the Met, Rijksmuseum, the British Museum, the Art Institute of Chicago, Europeana
+- the Internet Archive, Flickr Commons, the Digital Public Library of America, university and state archives
+- Google Images, Bing Images or other web image searches, news photo archives, encyclopedia and history sites
+
+Many of these sites have public-domain or openly licensed copies; record the real licence in `credit` when the site states one. Search with different words and in other languages, try the subject's other names, and look for the source a picture came from. Never settle for a wrong or look-alike picture because the first site was slow.
+
 Rules learned the hard way:
 
 - People: `"cut": true` (background removed). The face must be well lit and at least ~400 px tall in the source. Dark or busy photos cut badly: crop tight around the person (`"crop": [l, t, r, b]` as fractions) or use `"cut": false`.
