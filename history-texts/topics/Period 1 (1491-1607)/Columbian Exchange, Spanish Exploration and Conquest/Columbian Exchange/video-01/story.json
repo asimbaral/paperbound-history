@@ -1,0 +1,349 @@
+{
+ "title": "The One That Sailed Back",
+ "slug": "columbian-exchange-01",
+ "format": "9:16",
+ "music": "investigations",
+ "seed": 101,
+ "voice_file": "edge_take.wav",
+ "edge_rate": "+10%",
+ "images": {
+  "col": {
+   "commons": "File:Portrait of a Man, Said to be Christopher Columbus.jpg",
+   "cut": true,
+   "accent": "red",
+   "size": 1400,
+   "px": 2560
+  },
+  "land": {
+   "commons": "File:Landing of Columbus (2).jpg",
+   "cut": false,
+   "accent": "mustard",
+   "size": 1100
+  },
+  "naples": {
+   "commons": "File:Éloi Firmin Féron - Entrée de Charles VIII - 1495.jpg",
+   "cut": false,
+   "accent": "red",
+   "size": 1100
+  },
+  "syph": {
+   "commons": "File:Fracastoro - Syphilus.jpg",
+   "cut": false,
+   "accent": "teal",
+   "size": 1000
+  }
+ },
+ "beats": [
+  {
+   "say": "Explorers carried deadly germs to a whole new world. One disease sailed back, and everyone blamed the neighbours.",
+   "kind": "photo",
+   "bg": "rings-red",
+   "photo": "land",
+   "headline": [
+    "ONE DISEASE",
+    "SAILED BACK",
+    "BLAME THE",
+    "NEIGHBOURS"
+   ],
+   "headline_on": [
+    "Explorers",
+    "One",
+    "everyone",
+    "neighbours"
+   ],
+   "headline_colors": [
+    "",
+    "red",
+    "mustard",
+    ""
+   ],
+   "cap": false
+  },
+  {
+   "say": "That disease was syphilis, an infection spread mostly by sex. The world was the Americas, reached by Christopher Columbus's sailors.",
+   "kind": "hero",
+   "size": "full",
+   "bg": "press",
+   "band": "red",
+   "hero": "col",
+   "label": "COLUMBUS'S CREWS",
+   "headline": [
+    "SYPHILIS"
+   ],
+   "headline_on": [
+    "syphilis"
+   ],
+   "headline_at": "top",
+   "tags": [
+    {
+     "text": "1492–93",
+     "at": [
+      0.78,
+      0.3
+     ],
+     "color": "mustard",
+     "on": "Christopher"
+    }
+   ]
+  },
+  {
+   "say": "Smallpox and measles crossed the ocean and killed huge numbers of Native people. Almost nothing went the other way. Almost.",
+   "kind": "map",
+   "bg": "mustard",
+   "map": {
+    "bbox": [
+     [
+      -100,
+      -15
+     ],
+     [
+      20,
+      55
+     ]
+    ],
+    "pin": [
+     -72,
+     19
+    ],
+    "place": "THE AMERICAS"
+   },
+   "label": "GERMS → THE AMERICAS",
+   "label_size": 60,
+   "stamp": "ALMOST.",
+   "stamp_on": "Almost",
+   "drop": true
+  },
+  {
+   "say": "In fourteen ninety-five, a French army captured Naples, a city in southern Italy. Soon soldiers were falling sick.",
+   "kind": "photo",
+   "bg": "navy",
+   "photo": "naples",
+   "label": "1495 — NAPLES",
+   "tag": "FRENCH ARMY",
+   "notes": [
+    {
+     "text": "soldiers fall sick",
+     "at": [
+      0.5,
+      0.7
+     ],
+     "to": [
+      0.5,
+      0.55
+     ],
+     "on": "falling",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "say": "Back then, the disease was far more brutal than today. It could kill within months.",
+   "kind": "kinetic",
+   "bg": "red",
+   "lines": [
+    "FAR MORE",
+    "BRUTAL",
+    "THAN TODAY"
+   ],
+   "em": [
+    "brutal"
+   ],
+   "tags": [
+    {
+     "text": "COULD KILL WITHIN MONTHS",
+     "at": [
+      0.5,
+      0.72
+     ],
+     "color": "mustard",
+     "on": "kill"
+    }
+   ]
+  },
+  {
+   "say": "When the army went home, its soldiers carried it across Europe. And nobody wanted to own it.",
+   "kind": "map",
+   "bg": "kraft",
+   "map": {
+    "highlight": [
+     "France",
+     "Italy",
+     "Germany",
+     "Spain",
+     "Poland",
+     "Switzerland",
+     "Austria"
+    ],
+    "pin": [
+     14.25,
+     40.85
+    ],
+    "place": "NAPLES",
+    "sea": "teal"
+   },
+   "label": "SPREAD BY SOLDIERS",
+   "label_size": 76
+  },
+  {
+   "say": "Italians called it the French disease. The French called it the Naples disease.",
+   "kind": "document",
+   "bg": "rings-mustard",
+   "head": "WHO'S TO BLAME?",
+   "lines": [
+    "ITALIANS SAID:",
+    "\"THE FRENCH DISEASE\"",
+    "THE FRENCH SAID:",
+    "\"THE NAPLES DISEASE\""
+   ],
+   "mark": 1
+  },
+  {
+   "say": "Russians blamed the Poles. Turks blamed Christians. So where did it really come from?",
+   "kind": "scene",
+   "bg": "press-dark",
+   "letters": "?",
+   "letters_on": "So",
+   "letters_at": "top",
+   "tags": [
+    {
+     "text": "\"POLISH DISEASE\"",
+     "at": [
+      0.3,
+      0.4
+     ],
+     "color": "red",
+     "on": "Poles"
+    },
+    {
+     "text": "\"CHRISTIAN DISEASE\"",
+     "at": [
+      0.68,
+      0.47
+     ],
+     "color": "mustard",
+     "on": "Christians"
+    },
+    {
+     "text": "\"SPANISH DISEASE\"",
+     "at": [
+      0.34,
+      0.535
+     ],
+     "color": "teal",
+     "on": "Christians"
+    }
+   ],
+   "headline": [
+    "SO WHERE DID",
+    "IT COME FROM?"
+   ],
+   "headline_on": [
+    "So",
+    "come"
+   ]
+  },
+  {
+   "say": "Clue one: there's no clear case in Europe before Columbus's sailors came home.",
+   "kind": "document",
+   "bg": "teal",
+   "head": "CLUE 1",
+   "lines": [
+    "NO CLEAR CASE",
+    "IN EUROPE",
+    "BEFORE 1493"
+   ],
+   "stamp": "NONE FOUND",
+   "stamp_on": "came"
+  },
+  {
+   "say": "Clue two: skeletons in the Americas show related infections from much earlier.",
+   "kind": "map",
+   "bg": "mustard",
+   "map": {
+    "bbox": [
+     [
+      -120,
+      -40
+     ],
+     [
+      -35,
+      45
+     ]
+    ],
+    "pin": [
+     -90,
+     18
+    ],
+    "place": "THE AMERICAS",
+    "sea": "navy"
+   },
+   "label": "CLUE 2",
+   "stamp": "OLDER SKELETONS",
+   "stamp_on": "skeletons"
+  },
+  {
+   "say": "Clue three: a Spanish doctor later claimed he had treated Columbus's own crew for it.",
+   "kind": "document",
+   "bg": "rings-navy",
+   "head": "CLUE 3",
+   "lines": [
+    "DR. RUY DÍAZ DE ISLA",
+    "CLAIMED HE TREATED",
+    "COLUMBUS'S CREW",
+    "(WROTE IN 1539)"
+   ],
+   "mark": 1
+  },
+  {
+   "say": "So most scientists now think the disease came from the Americas. Some still argue.",
+   "kind": "kinetic",
+   "bg": "cream",
+   "lines": [
+    "MOST LIKELY:",
+    "FROM THE",
+    "americas"
+   ],
+   "em": [
+    "americas"
+   ],
+   "tags": [
+    {
+     "text": "STILL DEBATED",
+     "at": [
+      0.5,
+      0.7
+     ],
+     "color": "red",
+     "on": "argue"
+    }
+   ],
+   "drop": true
+  },
+  {
+   "say": "Every country blamed its neighbour. The trail most likely led back across the ocean.",
+   "kind": "photo",
+   "bg": "rings-teal",
+   "photo": "syph",
+   "label": "BLAME THE NEIGHBOURS?",
+   "label_size": 76,
+   "tag": "THE 1530 POEM THAT NAMED IT",
+   "stamp": "LOOK WEST",
+   "stamp_on": "ocean"
+  },
+  {
+   "say": "Disease went one way, almost. This was the one that sailed back.",
+   "kind": "kinetic",
+   "bg": "press-dark",
+   "swap": true,
+   "lines": [
+    "DISEASE WENT",
+    "ONE WAY…",
+    "THIS ONE",
+    "sailed back"
+   ],
+   "em": [
+    "sailed back"
+   ]
+  }
+ ]
+}
