@@ -1,0 +1,3 @@
+# Rise of Democratic Beliefs and Individualism
+
+The Second Great Awakening was a series of religious revivals beginning in the early 1800s that emphasized personal salvation, emotional preaching, and the ability of individuals to choose their own spiritual path. Preachers such as Charles Grandison Finney held camp meetings and revivals that attracted thousands and taught that people could perfect themselves and society through their own efforts. This democratic and individualistic spirit encouraged ordinary people to question established authority, join new denominations, and take part in reform movements aimed at improving American life.

@@ -1,0 +1,17 @@
+# Introduction
+
+> IDENTIFY THE BIG IDEA What new opportunities and risks did industrialization bring, and how did it reshape American society?
+
+17or millions of his contemporaries, Andrew Carnegie exemplified American success. Arriving from Scotland as a poor twelve-year-old in 1848, Carnegie found work as an errand boy for the Pennsylvania Railroad and rapidly scaled the managerial ladder. In 1865, he struck out on his own as an iron manufacturer, selling to friends in the railroad business. Encouraged by Republican tariffs to enter the steel industry, he soon built a massive steel mill outside Pittsburgh where a state-of-the-art Bessemer converter made steel refining dramatically more efficient. With Carnegie leading the way, steel became a major U.S. industry, reaching annual production of 10 million metric tons by 1900 — almost as much as the combined output of the world’s other top producers, Germany (6.6 million tons) and Britain (4.8 million).
+
+At first, skilled workers at Carnegie’s mill in Homestead, Pennsylvania, earned good wages. They had a strong union, and Carnegie affirmed workers’ right to organize. But Carnegie — confident that new machinery enabled him to replace many skilled laborers — eventually decided that collective bargaining was too expensive. In the summer of 1892, he withdrew to his estate in Scotland, leaving his partner Henry Clay Frick in command. A former coal magnate and veteran foe of labor, Frick was well qualified to do the dirty work. He announced that after July 1, members of the Amalgamated Association of Iron and Steel Workers would be locked out of the Homestead mill. If they wanted to return to work, they would have to abandon the union and sign new individual contracts. Frick fortified the mill and prepared to hire replacement workers. The battle was on.
+
+At dawn on July 6, barges chugging up the Monongahela River brought dozens of private armed guards from the Pinkerton Detective Agency, hired by Carnegie to defend the plant. Locked-out workers opened fire, starting a gunfight that left seven workers and three Pinkertons dead. Frick appealed to Pennsylvania’s governor, who sent the state militia to arrest labor leaders on charges of riot and murder. Most of the locked-out workers lost their jobs. The union was dead.
+
+As the Homestead lockout showed, industrialization was a controversial and often bloody process. During the half century after the Civil War, more and more Americans worked not as independent farmers or artisans but as employees of large corporations. Conditions of work changed for people of all economic classes. Drawn by the dynamic economy, immigrants arrived from around the globe. These transformations provoked working people, including farmers as well as industrial workers, to organize and defend their interests.
+
+---
+
+## Sidebars, figures, and captions
+
+> Marianna Mine Disaster The bituminous mines of Marianna, Pennsylvania, and many other rich sites provided the coal that fueled American industrial growth. On November 28, 1908, an explosion in the mine killed 158 workers. Many were American-born; some were Irish, Welsh, Italian, and Polish immigrants. Here, a horse-drawn wagon carries bodies recovered from the mine. Such catastrophes laid bare the human cost of industrialization. Marianna was one among many: in the same decade, disasters at Scofield, Utah; Jacobs Creek, Pennsylvania; Monongah, West Virginia; and Cherry, Illinois, each killed over 200 men. Library of Congress.

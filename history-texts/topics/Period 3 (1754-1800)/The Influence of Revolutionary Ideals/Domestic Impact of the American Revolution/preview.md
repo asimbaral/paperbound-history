@@ -1,0 +1,3 @@
+# Domestic Impact of the American Revolution
+
+The Revolution inspired new state constitutions that expanded voting rights for many white men, weakened established churches in several states, and promoted republican ideas of equality and civic virtue. Slavery came under new scrutiny as revolutionary ideals conflicted with bondage, leading northern states to adopt gradual emancipation laws while southern states largely preserved the institution. Women and free Black people contributed to the war effort and petitioned for greater rights, but most gained little immediate political equality despite their participation.

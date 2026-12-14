@@ -1,0 +1,3 @@
+# Causes of Economic Growth
+
+The United States economy expanded rapidly after 1945 because wartime industries converted to consumer production, pent-up demand was released, and government spending supported housing, highways, and education. The Servicemen's Readjustment Act of 1944, known as the GI Bill, helped veterans attend college and buy homes, while the Interstate Highway System begun in 1956 improved transportation and stimulated automobile and suburban growth. Advances in technology, abundant natural resources, and a growing workforce also raised productivity and made the United States the world's leading industrial power.

@@ -1,0 +1,3 @@
+# Colonization of the "New World"
+
+Spain established the first lasting European colonies in the Americas, building missions, presidios, and encomienda labor systems in Florida, the Southwest, and the Caribbean to extract wealth and spread Catholicism. France and the Netherlands focused more on fur trade and alliances with Indigenous peoples, founding Quebec, New Orleans, and New Amsterdam as commercial outposts rather than large settler colonies. England entered colonization later, chartering joint-stock companies that founded Jamestown in 1607 and Plymouth in 1620, beginning permanent English settlement in North America.

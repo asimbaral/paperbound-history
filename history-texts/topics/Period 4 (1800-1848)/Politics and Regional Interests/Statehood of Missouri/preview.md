@@ -1,0 +1,3 @@
+# Statehood of Missouri
+
+When Missouri applied for statehood as a slave state in 1819, it threatened the balance between free and slave states in the Senate and ignited a national debate over whether slavery should expand westward. The Missouri Compromise of 1820 admitted Maine as a free state and Missouri as a slave state, preserving the balance, and drew a line at 36 degrees 30 minutes north latitude, with slavery prohibited in the Louisiana Territory north of that line. The compromise eased the immediate crisis but revealed how deeply slavery divided the nation and foreshadowed future sectional conflict.

@@ -1,0 +1,3 @@
+# The Louisiana Purchase
+
+In 1803 President Thomas Jefferson purchased the Louisiana Territory from France for 15 million dollars, nearly doubling the size of the United States and securing control of the Mississippi River and the port of New Orleans. Jefferson had constitutional doubts about the purchase because the Constitution did not explicitly authorize acquiring new territory, but he proceeded because the deal secured western trade and room for expansion. The Lewis and Clark expedition explored the new territory and reached the Pacific coast, strengthening the claim of the United States to the far West and encouraging further westward migration.

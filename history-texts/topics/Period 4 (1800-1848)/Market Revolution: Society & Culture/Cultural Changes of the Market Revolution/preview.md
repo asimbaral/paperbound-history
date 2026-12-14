@@ -1,0 +1,3 @@
+# Cultural Changes of the Market Revolution
+
+The spread of a market economy encouraged a new consumer culture in which ordinary Americans bought mass-produced goods such as clocks, clothing, and household items rather than making them at home. Advances in printing, including the steam-powered press and the penny press, made newspapers and books cheaper and more widely available, spreading news, literature, and reform ideas to a broader audience. These changes also promoted values of self-discipline, punctuality, and individual success, which reformers and religious leaders linked to hard work and moral improvement.

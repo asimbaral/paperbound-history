@@ -1,0 +1,3 @@
+# An American Identity
+
+After independence, Americans began to develop a distinct national culture through literature, art, architecture, and education that emphasized republican values and the American landscape. Noah Webster promoted a uniquely American language and spelling in his dictionaries and textbooks, while artists such as Charles Willson Peale painted portraits of revolutionary leaders and American scenes. Despite these efforts, American identity remained contested, as regional differences, slavery, and the exclusion of women and Native peoples from full citizenship limited who counted as an American.

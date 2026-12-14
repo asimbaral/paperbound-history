@@ -1,0 +1,3 @@
+# Emergence of Two New Political Parties
+
+Andrew Jackson's election in 1828 marked the rise of the Democratic Party, which championed the common white man, opposed a strong national bank, and favored limited federal power. Opposition to Jackson, especially over the Bank War and his use of presidential vetoes, united National Republicans, former Federalists, and southern states' rights advocates into the Whig Party during the 1830s. The Democrats and Whigs formed the Second Party System, competing in national elections and offering voters distinct visions of government, economic development, and presidential power.

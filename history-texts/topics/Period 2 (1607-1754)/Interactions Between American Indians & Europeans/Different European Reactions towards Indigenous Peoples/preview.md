@@ -1,0 +1,3 @@
+# Different European Reactions towards Indigenous Peoples
+
+Spanish colonizers often sought to convert Indigenous peoples to Catholicism while exploiting their labor through the encomienda system, leading to resistance and demographic collapse from disease and overwork. French traders and missionaries generally formed alliances and kinship ties with Indigenous nations, relying on Native partners for the fur trade and military support against rival empires. English settlers more often pursued land acquisition and displacement, resulting in violent conflicts such as King Philip's War and the steady loss of Indigenous territory in New England and the Chesapeake.

@@ -1,0 +1,3 @@
+# Religious and Social Reforms
+
+The religious energy of the Second Great Awakening inspired many Americans to pursue reforms, believing that society could be improved and that sinful practices should be eliminated. Reformers campaigned against alcohol through the temperance movement, improved prisons and asylums, expanded public education under leaders such as Horace Mann, and organized the abolitionist movement against slavery. In 1848, the Seneca Falls Convention launched the organized women's rights movement, demanding legal equality and the right to vote and connecting the struggle for women's rights to the broader reform spirit of the era.

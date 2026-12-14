@@ -1,0 +1,3 @@
+# Youth Question Social Norms
+
+Young people in the 1960s, especially college students and members of the baby boom generation, increasingly questioned authority, traditional morality, and the values of their parents. Students for a Democratic Society, the Free Speech Movement at Berkeley, and the counterculture challenged university rules, racial inequality, and the Vietnam War through protests and alternative lifestyles. Youth activism helped drive the civil rights and antiwar movements, promoted new music, fashion, and attitudes toward sexuality, and contributed to lowering the voting age to eighteen through the Twenty-Sixth Amendment in 1971.

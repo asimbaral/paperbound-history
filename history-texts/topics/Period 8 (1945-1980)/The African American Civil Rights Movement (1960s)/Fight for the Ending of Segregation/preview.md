@@ -1,0 +1,3 @@
+# Fight for the Ending of Segregation
+
+In the early 1960s, African American activists used sit-ins, freedom rides, and marches to challenge segregation in restaurants, buses, and other public places. The March on Washington in 1963 and the Birmingham campaign increased national pressure on Congress, and televised violence against peaceful protesters shocked many white Americans. Congress responded with the Civil Rights Act of 1964, which banned segregation in public accommodations and discrimination in employment, and the Voting Rights Act of 1965, which protected African American voting rights in the South.

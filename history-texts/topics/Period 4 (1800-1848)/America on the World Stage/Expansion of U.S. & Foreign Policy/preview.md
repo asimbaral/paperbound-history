@@ -1,0 +1,3 @@
+# Expansion of U.S. & Foreign Policy
+
+The United States continued to expand westward and assert itself internationally, acquiring Florida from Spain through the Adams-Onís Treaty of 1819 and settling the northern boundary with Canada. President James Monroe announced the Monroe Doctrine in 1823, warning European powers against further colonization or interference in the Americas while promising that the United States would not meddle in European affairs. Although the United States lacked the military power to enforce the doctrine alone, it signaled growing American confidence and a claim to leadership in the Western Hemisphere.

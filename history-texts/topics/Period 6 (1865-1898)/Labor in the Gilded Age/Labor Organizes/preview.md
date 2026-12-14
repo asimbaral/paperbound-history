@@ -1,0 +1,3 @@
+# Labor Organizes
+
+As industrial workers faced long hours, low pay, and dangerous conditions, they formed unions such as the Knights of Labor and the American Federation of Labor to demand better wages, shorter hours, and safer workplaces. Major strikes, including the Great Railroad Strike of 1877, the Homestead Strike of 1892, and the Pullman Strike of 1894, revealed both worker militancy and strong opposition from employers and the government. Although many strikes failed and unions remained limited in membership, labor organizing established collective bargaining as a lasting strategy and pushed reformers to address industrial working conditions.

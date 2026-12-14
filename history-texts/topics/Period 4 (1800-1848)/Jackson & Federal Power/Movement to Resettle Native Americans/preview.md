@@ -1,0 +1,3 @@
+# Movement to Resettle Native Americans
+
+The Indian Removal Act of 1830 authorized President Andrew Jackson to negotiate treaties exchanging Native American lands in the Southeast for territory west of the Mississippi River, although many removals were forced. The Cherokee resisted removal in court and won a favorable ruling in Worcester versus Georgia in 1832, but Jackson refused to enforce the decision and the federal government pressed ahead with removal. The forced relocation of the Cherokee in 1838 and 1839, known as the Trail of Tears, killed thousands and exemplified the suffering caused by the removal of the Cherokee, Creek, Choctaw, Chickasaw, and Seminole peoples.

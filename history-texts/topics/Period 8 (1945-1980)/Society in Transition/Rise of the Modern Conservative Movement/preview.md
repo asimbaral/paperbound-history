@@ -1,0 +1,3 @@
+# Rise of the Modern Conservative Movement
+
+The modern conservative movement grew in response to the expansion of federal power, the civil rights movement, the counterculture, and the social changes of the 1960s and 1970s. Conservatives called for lower taxes, reduced government regulation, stronger national defense, and a return to traditional values, gaining support in the Sun Belt and among suburban voters. The movement gained political strength through figures such as Barry Goldwater and Ronald Reagan, the growth of conservative media and organizations, and opposition to liberal policies, culminating in Reagan's election in 1980.

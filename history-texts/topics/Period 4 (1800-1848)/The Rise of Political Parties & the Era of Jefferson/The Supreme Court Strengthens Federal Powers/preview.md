@@ -1,0 +1,3 @@
+# The Supreme Court Strengthens Federal Powers
+
+Under Chief Justice John Marshall, the Supreme Court asserted the power of judicial review in Marbury versus Madison in 1803, establishing the authority of the courts to declare acts of Congress unconstitutional. In McCulloch versus Maryland in 1819, the Court upheld the constitutionality of the Bank of the United States and ruled that states could not tax federal institutions, broadly interpreting the necessary and proper clause. In Gibbons versus Ogden in 1824, the Court gave the national government broad power over interstate commerce, reinforcing federal supremacy over the states in economic matters.

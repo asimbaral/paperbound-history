@@ -1,0 +1,3 @@
+# Enslavement Becomes Imbedded in the Southern Culture
+
+The invention of the cotton gin in 1793 made cotton profitable and transformed the South into a region dominated by plantation agriculture and enslaved labor, with cotton becoming the leading export of the United States. Slavery became deeply embedded in southern law, economy, and social life, as slave codes restricted the movement and rights of enslaved people and as planters defended the institution as a positive good. By the 1830s, most white southerners, even those who owned no enslaved people, accepted slavery as central to southern identity and prosperity, making compromise over its future increasingly difficult.

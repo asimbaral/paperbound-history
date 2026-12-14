@@ -1,0 +1,3 @@
+# Domestic Issues
+
+Hamilton proposed a financial plan to fund the national debt, assume state debts, create a national bank, and encourage manufacturing through tariffs and federal support. The Whiskey Rebellion of 1794 tested federal authority when western Pennsylvania farmers protested a tax on whiskey, and Washington used militia force to suppress the uprising and demonstrate national power. Debates over the Alien and Sedition Acts of 1798 showed tensions over civil liberties, as Federalists restricted criticism of the government and Democratic-Republicans responded with the Kentucky and Virginia Resolutions.

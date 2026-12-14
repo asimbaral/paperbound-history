@@ -1,0 +1,3 @@
+# Reasons for Slavery and Attitude Towards Enslavement
+
+Planters in the Chesapeake and the Lower South turned to enslaved African labor because indentured servitude declined, tobacco and rice demanded intensive work, and enslaved people could be held for life. Racial slavery was justified through emerging ideas of African inferiority, reinforced by laws such as the Virginia slave codes that defined enslaved status as hereditary and denied basic rights. Attitudes toward enslavement varied, with some colonists defending it as economically necessary and divinely sanctioned, while others, including some Quakers, began to question its morality by the early eighteenth century.

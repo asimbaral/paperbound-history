@@ -1,0 +1,3 @@
+# Americans on the Move
+
+Between 1865 and 1898, millions of Americans moved within the country, including rural families heading west, Southern Black migrants seeking work and safety, and workers moving to industrial cities. Immigrants arrived in large numbers from Europe, especially southern and eastern Europe after 1880, as well as from China, Mexico, and other regions, drawn by jobs, land, and the promise of opportunity. This movement created diverse urban neighborhoods and western communities, while also straining housing, jobs, and public services and sparking conflict over culture and competition for work.

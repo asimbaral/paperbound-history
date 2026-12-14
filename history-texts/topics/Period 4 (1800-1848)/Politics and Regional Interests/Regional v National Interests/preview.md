@@ -1,0 +1,3 @@
+# Regional v National Interests
+
+As the nation grew, the Northeast, the South, and the West developed distinct economic interests that often clashed with national policies, a tension known as sectionalism. Henry Clay's American System proposed a national bank, a protective tariff, and federally funded internal improvements such as roads and canals, but the South opposed the tariff because it raised prices on imported goods while the West and Northeast supported different parts of the plan. Debates over tariffs, internal improvements, and the expansion of slavery showed that regional loyalty increasingly competed with national unity in American politics.

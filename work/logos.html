@@ -1,0 +1,25 @@
+<title>PaperboundHistory Brand Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* one column of options: circle preview as YouTube crops it, then download */
+:root{--bg:#eee6d4;--fg:#1a1714;--btn:#c43026;--btnfg:#f0e9db}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1a18;--fg:#f0e9db;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1a18;--fg:#f0e9db;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;padding-block:24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:1000px;margin:auto;display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+h1{max-width:1000px;margin:0 auto 24px;font:700 28px/1.2 Georgia,serif}
+figure{margin:0;text-align:center}
+figure>img{width:100%;aspect-ratio:1;border-radius:50%}
+button{font:inherit;font-weight:700;background:var(--btn);color:var(--btnfg);border:0;padding:8px 18px;cursor:pointer}
+</style>
+<h1>Channel intro</h1>
+<section style="max-width:1000px;margin:0 auto 40px;text-align:center"><video src="intro.mp4" controls playsinline preload="auto" style="width:100%;aspect-ratio:16/9"></video><p><button data-f="intro.mp4" data-n="intro.mp4" hidden>Download MP4</button></p></section>
+<h1>Logo options</h1>
+<main>
+<figure><img src="logo-mark.png" alt="Bust of Herodotus rising from an open book on red rings"><p>1. Herodotus and book</p><button data-f="logo-mark-2048.png" data-n="logo-mark.png" hidden>Download PNG</button></figure>
+<figure><img src="logo-name.png" alt="Bust of Herodotus above the channel name on teal rings"><p>2. With channel name</p><button data-f="logo-name-2048.png" data-n="logo-name.png" hidden>Download PNG</button></figure>
+<figure><img src="logo-monogram.png" alt="P and H on torn paper over mustard rings"><p>3. Monogram</p><button data-f="logo-monogram-2048.png" data-n="logo-monogram.png" hidden>Download PNG</button></figure>
+</main>
+<script>
+claude.use("downloads").then(d=>{if(!d)return;document.querySelectorAll("button").forEach(b=>{b.hidden=false;b.onclick=async()=>{try{const r=await fetch(b.dataset.f);await d.save({filename:b.dataset.n,data:await r.blob()})}catch(e){}}})})
+</script>

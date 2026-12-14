@@ -1,0 +1,3 @@
+# Elements of a New American Culture
+
+In the early nineteenth century, Americans began to create a distinct national culture in literature, art, and language rather than simply imitating European models. Writers such as Washington Irving and James Fenimore Cooper celebrated American landscapes and frontier life, while Noah Webster's dictionary and schoolbooks promoted a distinctly American form of English. Artists of the Hudson River School painted grand scenes of American wilderness, and architects adopted Greek Revival styles that associated the republic with the democratic ideals of ancient Greece.

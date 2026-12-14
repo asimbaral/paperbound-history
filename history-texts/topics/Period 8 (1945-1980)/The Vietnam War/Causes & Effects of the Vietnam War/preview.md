@@ -1,0 +1,3 @@
+# Causes & Effects of the Vietnam War
+
+The United States became involved in Vietnam to contain communism after France withdrew from Indochina and Vietnam was divided into a communist North and a noncommunist South. Under Presidents John Kennedy and Lyndon Johnson, American military involvement escalated from advisers to large combat forces, despite growing protests, the difficulty of guerrilla warfare, and the lack of a clear path to victory. The war ended with the withdrawal of United States forces in 1973 and the fall of Saigon in 1975, leaving deep divisions in American society, distrust of government, and limits on presidential war powers through the War Powers Resolution of 1973.

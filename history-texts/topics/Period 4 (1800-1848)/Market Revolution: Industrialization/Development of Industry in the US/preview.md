@@ -1,0 +1,3 @@
+# Development of Industry in the US
+
+The Market Revolution transformed the American economy as factories, new transportation networks, and new communication systems connected distant regions into a national market. Textile mills in New England, beginning with Samuel Slater's mill and Francis Cabot Lowell's factory system, used water power and wage labor to mass-produce cloth, while Eli Whitney's interchangeable parts and the spread of steam power increased manufacturing efficiency. Canals such as the Erie Canal, completed in 1825, and later railroads lowered the cost of moving goods, encouraged commercial farming in the West, and tied regional economies together.

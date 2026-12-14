@@ -1,0 +1,3 @@
+# Change in Voting & Strife Within Political Party
+
+During the 1820s and 1830s, most states removed property requirements for voting, extending the vote to nearly all adult white men and making American politics more democratic. Political parties responded by holding nominating conventions, organizing campaigns, and appealing directly to ordinary voters, who turned out in much larger numbers than before. The Democratic-Republican Party split over the disputed election of 1824, with supporters of Andrew Jackson and John Quincy Adams forming rival factions that eventually became the Democrats and the National Republicans.

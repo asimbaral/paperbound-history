@@ -1,0 +1,89 @@
+# The New Deal Arrives, 1933–1935
+
+The ideological differences between Herbert Hoover and Franklin Roosevelt were not vast. Both leaders wished to maintain the nation’s economic institutions and social values, to save capitalism while easing its worst downturns. Both believed in a balanced government budget and extolled the values of hard work, cooperation, and sacrifice. But Roosevelt’s personal charm, political savvy, and willingness to experiment made him far more effective and more popular than Hoover. Most Americans felt a kinship with their new president, calling him simply FDR. His New Deal would put people to work and restore hope for the nation’s future.
+
+## Roosevelt and the First Hundred Days
+
+A wealthy patrician, Roosevelt was an unlikely figure to inspire millions of ordinary Americans. But his close rapport with the American people was critical to his political success. More than 450,000 letters poured into the White House in the week after his inauguration. The president’s masterful use of the new medium of radio, especially his evening radio addresses to the American public known as fireside chats, made him an intimate presence in people’s lives. Thousands of citizens felt a personal relationship with FDR, saying, “He gave me a job” or “He saved my home” (American Voices, p. 742).
+
+Citing the national economic emergency, Roosevelt further expanded the presidential powers that Theodore Roosevelt and Woodrow Wilson had increased previously. To draft legislation and policy, he relied heavily on financier Bernard Baruch and a “Brains Trust” of professors from Columbia, Har vard, and other leading universities. Roosevelt also turned to his talented cabinet, which included Harold L. Ickes, secretary of the interior; Frances Perkins at the Labor Department; Henry A. Wallace at Agriculture; and Henry Morgenthau Jr., secretary of the treasury. These intellectuals and administrators attracted hundreds of highly qualified recruits to Washington. Inspired by New Deal idealism, many of them would devote their lives to public service and the principles of social-welfare liberalism.
+
+Roosevelt could have done little, however, without a sympathetic Congress. The 1932 election had swept Democratic majorities into both the House and Senate, giving the new president the lawmaking allies he needed. The first months of FDR’s administration produced a whirlwind of activity on Capitol Hill. In a legendary session, known as the Hundred Days, Congress enacted fifteen major bills that focused primarily on four problems: banking failures, agricultural overproduction, the business slump, and soaring unemployment. Derided by some as an “alphabet soup” because of their many abbreviations (CCC, WPA, AAA, etc.), the new policies and agencies were more than bureaucracies: they represented the emergence of a new Ameri can state. Banking Reform The weak banking system hobbled the entire economy, curtailing consumer spending and business investment. Widespread bank failures had reduced the savings of nearly nine million families, and panicked account holders raced to withdraw their funds. On March 5, 1933, the day after his inauguration, FDR declared a national “bank holiday” — closing all the banks — and called Congress into special session. Four days later, Congress passed the Emergency Banking Act, which permitted banks to reopen if a Treasury Department inspection showed that they had sufficient cash reserves.
+
+In his first Sunday night fireside chat, to a radio audience of sixty million, the president reassured citizens that their money was safe. When the banks reopened on March 13, calm prevailed and deposits exceeded withdrawals, restoring stability to the nation’s basic financial institutions. “Capitalism was saved in eight days,” quipped Roosevelt’s advisor Raymond Moley. Four thousand banks had collapsed in the months prior to Roosevelt’s inauguration; only sixty-one closed their doors in all of 1934 (Table 23.1). A second banking law, the Glass-Steagall Act, further restored public confidence by creating the Federal Deposit Insurance Corporation (FDIC), which insured deposits up to $2,500 (and now insures them up to $250,000). The act also prohibited banks from making risky, unsecured investments with the deposits of ordinary people. And in a profoundly important economic and symbolic gesture, Roosevelt removed the U.S. Treasury from the gold standard in June 1933, which allowed the Federal Reserve to lower interest rates; since 1931, it had been raising rates, which had only deepened the downturn. Saving the banks and leaving the gold standard led to a mild and, it would turn out, brief recovery. Agriculture and Manufacturing Roosevelt and the New Deal Congress next turned to agriculture and manufacturing. In those sectors, a seeming paradox was evident: the depression led to overproduction in agriculture and underproduction in manufacturing. Reversing both problematic trends was critical. The Agricultural Adjustment Act (AAA) began direct governmental regulation of the farm economy for the first time. To solve the problem of overproduction, which lowered prices, the AAA provided cash subsidies to farmers who cut production of seven major commodities: wheat, cotton, corn, hogs, rice, tobacco, and dairy products. Policymakers hoped that farm prices would rise as production fell.
+
+By dumping cash in farmers’ hands, the AAA briefly stabilized the farm economy. But the act’s benefits were not evenly distributed. Subsidies went primarily to the owners of large and medium-sized farms, who often cut production by reducing the amount of land they rented to tenants and sharecroppers. In Mississippi, one plantation owner received $26,000 from the federal government, while thousands of black sharecroppers living in the same county received only a few dollars in relief payments.
+
+In manufacturing, the New Deal attacked declining production with the National Industrial Recovery Act. A new government agency, the National Recovery Admin istration (NRA), set up separate self-governing private associations in six hundred industries. Each industry — ranging from large corporations producing coal, cotton textiles, and steel to small businesses making pet food and costume jewelry — regulated itself by agreeing on prices and production quotas. Because large companies usually ran these associations, the NRA solidified their power at the expense of smaller enterprises and consumer interests.
+
+The AAA and the NRA were designed to rescue the nation’s productive industries and stabilize the economy. The measures had positive effects in some regions, but most historians agree that, overall, they did little to end the depression. Unemployment Relief The Roosevelt administration next addressed the massive unemployment problem. By 1933, local governments and private charities had exhausted their resources and were looking to Washington for assistance. Although Roosevelt wanted to avoid a budget deficit, he asked Congress to provide relief for millions of unemployed Americans. In May, Congress established the Federal Emergency Relief Administration (FERA). Directed by Harry Hopkins, a hard-driving social worker from New York, the FERA provided federal funds for state relief programs.
+
+Roosevelt and Hopkins had strong reservations about the “dole,” the nickname for government welfare payments. As Hopkins put it, “I don’t think anybody can go year after year, month after month, accepting relief without affecting his character.” To support the traditional values of individualism, the New Deal put people to work. Early in 1933, Congress established the Public Works Administration (PWA), a construction program, and several months later, Roosevelt created the Civil Works Administration (CWA) and named Hopkins its head. Within thirty days, Hopkins had put 2.6 million men and women to work; at its peak in 1934, the CWA provided jobs for 4 million Americans repairing bridges, building highways, and constructing public buildings. A stopgap measure to get the country through the winter of 1933–1934, the CWA lapsed in the spring, when Repub lican opposition compelled New Deal ers to abandon it. A longer-term program, the Civilian Conservation Corps (CCC), mobilized 250,000 young men to do reforestation and conservation work. Over the course of the 1930s, the “CCC boys” built thousands of bridges, roads, trails, and other structures in state and national parks, bolstering the national infrastructure (Map 23.2). Housing Crisis Millions of Americans also faced the devastating prospect of losing their homes. The economic expansion of the 1920s had produced the largest inflationary housing bubble in American history to that point, a scenario in which home prices rose wildly, fueled by excessive borrowing. In the early 1930s, as home prices collapsed and banks closed, home owners were dragged down with them. More than half a million Americans lost their homes between 1930 and 1932, and in cities such as Cleveland and Indianapolis, half of all home mortgage holders faced possible foreclosure. In response, Congress created the Home Owners Loan Corporation (HOLC) to refinance home mortgages. In just two years, the HOLC helped more than a million Americans retain their homes. The Federal Housing Act of 1934 would extend this program under a new agency, the Federal Housing Administration (FHA). Together, the HOLC, the FHA, and the subsequent Housing Act of 1937 permanently changed the mortgage system and set the foundation for the broad expansion of home ownership in the post–World War II decades (Chapter 25).
+
+When an exhausted Congress recessed in June 1933, at the end of the Hundred Days, it had enacted Roosevelt’s agenda: banking reform, recovery programs for agriculture and industry, public works, and unemployment relief. Few presidents had won the passage of so many measures in so short a time. The new federal agencies were far from perfect and had their critics on both the radical left and the conservative right. But the vigorous actions taken by Roosevelt and Congress had halted the downward economic spiral of the Hoover years, stabilized the financial sector, and sent a message of hope from the nation’s political leaders. For all that, however, the New Deal did not break the grip of the depression.
+
+## The New Deal Under Attack
+
+As New Dealers waited anxiously for the economy to revive, Roosevelt turned his attention to the reform of Wall Street, where reckless speculation and overleveraged buying of stocks had helped trigger the financial panic of 1929. In 1934, Congress established the Securi ties and Exchange Commission (SEC) to regulate the stock market. The commission had broad powers to determine how stocks and bonds were sold to the public, to set rules for margin (credit) transactions, and to prevent stock sales by those with inside information about corporate plans. The Banking Act of 1935 authorized the president to appoint a new Board of Governors of the Federal Reserve System, placing control of interest rates and other money-market policies in a federal agency rather than in the hands of private bankers. Critics on the Right Such measures exposed the New Deal to attack from economic conservatives — also known as the political right. A man of wealth, Roosevelt saw himself as the savior of American capitalism, declaring simply, “To preserve we had to reform.” Many bankers and business executives disagreed. To them, FDR became “That Man,” a traitor to his class. In 1934, Republican business leaders joined with conservative Democrats in the Liberty League to fight what they called the “reckless spending” and “socialist” reforms of the New Deal. Herbert Hoover condemned the NRA as a “state-controlled or state-directed social or economic system.” That, declared the former president, was “tyranny, not liberalism.”
+
+The National Association of Manufacturers (NAM) was even more important than the Liberty League in opposing the New Deal, as the NAM’s influence stretched far into the post–World War II decades. Sparked by a new generation of business leaders who believed that a publicity campaign was needed to “serve the purposes of business salvation,” the NAM produced radio programs, motion pictures, billboards, and direct mail in the late 1930s. In response to what many conservatives perceived as Roosevelt’s antibusiness policies, the NAM promoted free enterprise and unfettered capitalism. After World War II, the NAM emerged as a staunch critic of liberalism and forged alliances with influential conservative politicians such as Barry Goldwater and Ronald Reagan.
+
+For its part, the Supreme Court repudiated several cornerstones of the early New Deal. In May 1935, in *Schechter v. United States*, the Court unanimously ruled the National Industrial Recovery Act unconstitutional because it delegated Congress’s lawmaking power to the executive branch and extended federal authority to intrastate (in contrast to interstate) commerce. Roosevelt protested but watched helplessly as the Court struck down more New Deal legislation: the Agricultural Adjustment Act, the Railroad Retire ment Act, and a debt-relief law known as the Frazier-Lemke Act. Critics on the Populist Left If business leaders and the Supreme Court thought that the New Deal had gone too far, other Americans believed it had not gone far enough. Among these were public figures who, in the tradition of American populism, sought to place government on the side of ordinary citizens against corporations and the wealthy. Francis Townsend, a doctor from Long Beach, California, spoke for the nation’s elderly, most of whom had no pensions and feared poverty. In 1933, Townsend proposed the Old Age Revolving Pension Plan, which would give $200 a month (about $3,300 today) to citizens over the age of sixty. To receive payments, the elderly would have to retire and open their positions to younger workers. Townsend Clubs sprang up across the country in support of the Townsend Plan, mobilizing mass support for old-age pensions.
+
+The most direct political threat to Roosevelt came from Louisiana senator Huey Long. As the Democratic governor of Louisiana from 1928 to 1932, the flamboyant Long had achieved stunning popularity. He increased taxes on corporations, lowered the utility bills of consumers, and built new highways, hospitals, and schools. To push through these measures, Long seized almost dictatorial control of the state government. Now a U.S. senator, Long broke with the New Deal in 1934 and, like Townsend, established a national movement. According to his Share Our Wealth Society, inequalities in the distribution of wealth prohibited millions of ordinary families from buying goods, which kept factories humming. Long’s society advocated a tax of 100 percent on all income over $1 million and on all inheritances over $5 million. He hoped that this populist program would carry him into the White House.
+
+That prospect encouraged conservatives, who hoped that a split between New Dealers and populist reformers might return the Republican Party, and its ideology of limited government and free enterprise, to political power. In fact, Roosevelt feared that Townsend and Long, along with the popular “radio priest,” Father Charles Coughlin, might join forces to form a third party. He had to respond or risk the political unity of the country’s liberal forces (Map 23.3).
+
+---
+
+## Sidebars, figures, and captions
+
+> **EXPLAIN CONSEQUENCES** What specific new roles did the American government take up as a result of the legislation passed during the first hundred days?
+
+> 741
+
+> TABLE 23.1
+
+> American Banks and Bank Failures, 1920–1940
+
+> Year Total Number of Banks Total Assets ($ billion) Bank Failures
+
+> 1920
+
+> 30,909 53.1 168
+
+> 1929
+
+> 25,568 72.3 659
+
+> 1931
+
+> 22,242 70.1 2,294
+
+> 1933
+
+> 14,771 51.4 4,004
+
+> 1934
+
+> 15,913 55.9 61
+
+> 1940
+
+> 15,076 79.7 48
+
+> Selling the NRA in Chinatown
+
+> To mobilize support for its program, the National Recovery Administration (NRA) distributed millions of posters to businesses and families, urging them to display its symbol, the Blue Eagle, in shops, factories, and homes. Here Constance King and Mae Chinn of the Chinese YMCA affix a poster (and a Chinese translation) to a shop in San Francisco that is complying with the NRA codes. © Bettmann/Corbis.
+
+> 745
+
+> MAP 23.2 Civilian Conservation Corps Camps
+
+> The Civilian Conservation Corps (CCC) gave hope to unemployed young men during the Great Depression. The first camp opened in Big Meadows, Virginia, in July 1933, and by the end of the decade CCC camps had appeared across the length of the country, located in rural, mountainous, and forested regions alike. Young men constructed bridges and roads, built hiking trails, erected public campgrounds, and performed other improvements. By the early 1940s, the CCC had planted three billion trees, among its many other contributions to the national infrastructure.
+
+> **COMPARE AND CONTRAST** How did critics on the right and left represent different kinds of challenges to Roosevelt and the New Deal?
+
+> Father Coughlin
+
+> One of the foremost critics of the New Deal was the “Radio Priest,” Father Charles E. Coughlin. Coughlin believed that Roosevelt and the Democratic Party had not gone far enough in their efforts to ensure the social welfare of all citizens. For instance, he and his organization, the National Union for Social Justice, urged Roosevelt to nationalize the banks. Coughlin, whose radio audience reached 30 million at the height of his popularity, was one of the most recognizable religious leaders in the country. Unfortunately, his remarks in the early 1930s were often laced with anti-Semitism (anti-Jewish sentiment). © Bettmann/Corbis.

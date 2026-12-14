@@ -1,0 +1,3 @@
+# Minorities Seek Equality
+
+Inspired by the African American civil rights movement, other groups demanded equal treatment in the 1960s and 1970s, including Latinos, Native Americans, Asian Americans, and women. Cesar Chavez and the United Farm Workers organized Mexican American laborers, the American Indian Movement protested broken treaties and demanded tribal sovereignty, and the National Organization for Women pushed for equal rights for women. These movements expanded the meaning of civil rights beyond racial desegregation to include cultural recognition, political power, economic justice, and gender equality.

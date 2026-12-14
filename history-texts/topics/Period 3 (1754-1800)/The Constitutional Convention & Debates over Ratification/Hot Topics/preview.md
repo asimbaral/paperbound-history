@@ -1,0 +1,3 @@
+# Hot Topics
+
+Delegates at the Constitutional Convention debated how to represent states in the legislature, ultimately agreeing to the Great Compromise of a House based on population and a Senate with equal representation for each state. The Three-Fifths Compromise counted enslaved people as three fifths of a person for representation and taxation, protecting slavery while giving southern states greater political power. Delegates also argued over the power of the presidency, the regulation of the slave trade, and ratification, with Federalists supporting the Constitution and Anti-Federalists demanding a bill of rights.

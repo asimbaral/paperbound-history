@@ -1,0 +1,3 @@
+# Social Changes of the Market Revolution in the US
+
+The Market Revolution reshaped American society as more people left family farms to work for wages in mills, cities, and workshops, creating a new working class and a growing urban middle class. Cities grew rapidly, especially in the Northeast, as immigrants and rural migrants sought factory jobs, leading to crowded housing, new social problems, and greater economic inequality. Middle-class culture increasingly emphasized domesticity and separate spheres, with men working outside the home while women were expected to manage the household and raise children.

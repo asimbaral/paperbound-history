@@ -1,0 +1,3 @@
+# Public Debate For & Against Immigration
+
+Supporters of immigration argued that newcomers supplied needed labor, contributed skills and entrepreneurship, enriched American culture, and fulfilled the nation's ideals as a refuge for the oppressed. Opponents, including nativists and labor unions, claimed that immigrants depressed wages, took jobs, resisted assimilation, and threatened American traditions, religion, and political stability. The debate led to restrictive measures such as the Chinese Exclusion Act of 1882 and later calls for literacy tests and quotas, reflecting growing tension between openness and restriction.

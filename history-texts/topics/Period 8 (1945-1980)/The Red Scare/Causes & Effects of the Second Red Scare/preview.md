@@ -1,0 +1,3 @@
+# Causes & Effects of the Second Red Scare
+
+Fears of communism intensified after the Soviet Union tested an atomic bomb in 1949, China became communist the same year, and the Korean War began in 1950. Senator Joseph McCarthy and the House Un-American Activities Committee investigated alleged communists in government, Hollywood, labor unions, and universities, often relying on accusations and blacklists rather than proven espionage. The Second Red Scare limited free speech, damaged careers, and encouraged loyalty oaths, although McCarthy lost influence after televised hearings in 1954 exposed his tactics.

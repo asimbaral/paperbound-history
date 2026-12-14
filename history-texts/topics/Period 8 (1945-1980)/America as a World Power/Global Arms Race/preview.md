@@ -1,0 +1,3 @@
+# Global Arms Race
+
+The United States and the Soviet Union competed to build larger and more powerful nuclear arsenals, developing hydrogen bombs, intercontinental ballistic missiles, and submarine-launched weapons. The doctrine of mutually assured destruction held that a nuclear attack by either side would bring devastating retaliation, which leaders believed would deter direct war between the superpowers. The arms race increased defense spending, fueled fears of nuclear war during crises such as the Cuban Missile Crisis in 1962, and later prompted arms control agreements such as the Strategic Arms Limitation Talks.

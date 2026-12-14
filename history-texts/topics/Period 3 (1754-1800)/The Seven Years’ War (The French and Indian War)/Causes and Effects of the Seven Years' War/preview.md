@@ -1,0 +1,3 @@
+# Causes and Effects of the Seven Years' War
+
+Rivalry between Britain and France over control of the Ohio River Valley and North American trade sparked fighting that began in North America in 1754 and expanded into a global conflict. Britain ultimately defeated France in 1763 and gained Canada and lands east of the Mississippi River under the Treaty of Paris, while Spain received Louisiana and France lost most of its North American empire. The war left Britain deeply in debt and convinced British leaders to tax the colonies and tighten control, which increased colonial resentment and helped set the stage for the American Revolution.

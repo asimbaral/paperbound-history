@@ -1,0 +1,3 @@
+# The War of 1812
+
+The War of 1812 grew from British impressment of American sailors, interference with American trade during the Napoleonic Wars, and frontier conflicts that many Americans blamed on British support for Native American resistance. War Hawks in Congress pushed President James Madison toward war in hopes of defending national honor and expanding into Canada and Florida, while New England Federalists opposed the war and met at the Hartford Convention in 1814 to protest it. The Treaty of Ghent ended the war in 1814 without settling the original disputes, but Andrew Jackson's victory at New Orleans and the survival of the nation produced a surge of nationalism and the collapse of the Federalist Party.
